@@ -1,0 +1,262 @@
+---
+description: MBA 考研英语背单词 App 项目概述和技术栈
+alwaysApply: true
+---
+
+# MBA 考研英语背单词 App
+
+## 项目状态
+
+**当前版本：** v1.0.0  
+**项目状态：** ✅ **所有主要功能已完成并归档**  
+**完成日期：** 2024-12-23
+
+### 完成情况
+- **总阶段数：** 10 个（100% 完成）
+- **总任务数：** 69 个（100% 完成）
+- **数据库版本：** 9
+- **归档位置：** `.apm/archive/v1.0.0/`（163 个文件）
+
+### 关键文档位置
+
+**新版本开发前必读文档：**
+- 📖 [项目实现总结](docs/v1.0.0-reference/PROJECT_IMPLEMENTATION_SUMMARY.md) ⭐⭐⭐ - 所有已实现的功能、数据模型、服务层、UI 组件
+- 📖 [设计文档总结](docs/v1.0.0-reference/DESIGN_DOCUMENTATION_SUMMARY.md) ⭐⭐⭐ - 关键设计决策和架构设计
+- 📖 [下个版本开发设置指南](docs/v1.0.0-reference/NEXT_VERSION_SETUP_GUIDE.md) ⭐⭐ - 新版本开发流程和指南
+- 📖 [版本信息](docs/v1.0.0-reference/VERSION_INFO.md) ⭐⭐ - 版本概述、技术栈、功能模块
+
+**完整归档：** `.apm/archive/v1.0.0/`  
+**Manager Agent 交接：** `.apm/Manager_Agent_Handover_File.md`
+
+## 项目概述
+
+这是一个完整的 MBA 考研英语备考解决方案，包含两个主要部分：
+
+### 1. Python 数据分析工具
+- 从历年真题（2010-2025）中提取和统计单词频率
+- 使用 NLTK WordNet 和在线翻译服务获取单词释义和词性
+- 生成符合规范标准的 JSON 数据文件，供 macOS App 导入
+- 支持单词过滤、标签提取、数据验证等功能
+
+### 2. macOS 背单词 App (WordApp)
+- 本地 macOS 应用，使用 SwiftUI 构建
+- 支持从 JSON 文件导入历年真题词汇
+- 实现遗忘曲线复习算法
+- 支持熟练掌握标记和易忘词自动沉淀
+- 多维度标签系统（年份、题型、难度、高频词等）
+- SQLite 数据库存储
+
+## 技术栈
+
+### Python 部分
+- **编程语言**: Python 3.14+
+- **主要依赖库**:
+  - `nltk`: 自然语言处理，用于词性标注、词形还原
+  - `deep_translator`: 在线翻译服务（Google Translator 等）
+  - `beautifulsoup4`: HTML/文档解析
+  - `requests`: HTTP 请求
+
+### Swift/macOS 部分
+- **编程语言**: Swift 5.9+
+- **UI 框架**: SwiftUI
+- **数据库**: SQLite.swift (0.15.0+)
+- **最低系统版本**: macOS 14.0
+- **开发工具**: Xcode 15.0+
+
+## 项目结构
+
+```
+mba/
+├── docs/                          # 文档目录
+│   ├── v1.0.0-reference/         # v1.0.0 版本参考文档 ⭐
+│   │   ├── PROJECT_IMPLEMENTATION_SUMMARY.md  # 项目实现总结 ⭐⭐⭐
+│   │   ├── DESIGN_DOCUMENTATION_SUMMARY.md    # 设计文档总结 ⭐⭐⭐
+│   │   ├── NEXT_VERSION_SETUP_GUIDE.md        # 下个版本开发指南 ⭐⭐
+│   │   ├── VERSION_INFO.md                    # 版本信息 ⭐⭐
+│   │   └── ARCHIVE_INDEX.md                   # 归档索引
+│   ├── english/                  # 英语阅读材料目录
+│   │   ├── 2010.md              # 历年真题（Markdown 格式）
+│   │   ├── 2010_word_stats.md   # 单词统计报告
+│   │   ├── 2018_words.json      # 生成的 JSON 数据文件
+│   │   └── excluded_words.json  # 排除词库
+│   ├── generate_word_stats.py   # 生成单词统计脚本
+│   ├── word_manager.py          # 单词管理统一入口
+│   └── translation_cache.json   # 翻译缓存文件
+├── data_generator/               # 数据生成模块
+│   ├── generate_word_data.py     # 主数据生成脚本
+│   ├── tag_extractor.py          # 标签提取模块
+│   ├── word_processor.py        # 单词处理模块
+│   └── json_generator.py        # JSON 生成模块
+├── WordApp/                      # macOS 背单词 App
+│   ├── WordAppApp.swift          # App 入口
+│   ├── ContentView.swift         # 主内容视图
+│   ├── Models/                   # 数据模型（18 个文件）
+│   │   ├── Word.swift            # 单词模型
+│   │   ├── Tag.swift             # 标签模型
+│   │   ├── LearningTask.swift    # 学习任务模型
+│   │   ├── WordLearningRecord.swift # 学习记录模型
+│   │   └── ...                   # 其他模型
+│   ├── Views/                    # 视图组件（30+ 个文件）
+│   │   ├── MainView.swift        # 主视图
+│   │   ├── LearningView.swift    # 学习视图
+│   │   ├── WordCardView.swift    # 单词卡片视图
+│   │   ├── MyView.swift          # "我的"界面
+│   │   └── ...                   # 其他视图
+│   ├── Services/                 # 服务层（26 个文件）
+│   │   ├── DatabaseService.swift # 数据库服务（版本 9）
+│   │   ├── WordRepository.swift  # 单词仓库
+│   │   ├── LearningTaskService.swift # 学习任务服务
+│   │   └── ...                   # 其他服务
+│   └── Tests/                    # 测试文件
+├── .apm/                         # APM 项目管理
+│   ├── archive/                  # 版本归档
+│   │   └── v1.0.0/               # v1.0.0 完整归档（163 个文件）
+│   ├── Manager_Agent_Handover_File.md # Manager Agent 交接文件
+│   └── guides/                   # APM 系统指南
+└── .cursor/rules/                # Cursor 规则目录
+```
+
+## 数据流程
+
+1. **数据生成** (Python):
+   - 从 Markdown 格式的历年真题中提取单词
+   - 统计词频，提取标签（年份、题型等）
+   - 获取词性和中文释义（NLTK + 在线翻译）
+   - 生成符合规范的 JSON 文件（参考 `docs/data_format_specification.md`）
+
+2. **数据导入** (Swift):
+   - 用户通过 App 界面选择 JSON 文件
+   - JSONImportService 验证和解析 JSON 数据
+   - DatabaseImportService 将数据导入 SQLite 数据库
+   - 支持进度显示和错误处理
+
+3. **学习功能** (Swift):
+   - 单词卡片展示（WordCardView）
+   - 遗忘曲线复习算法
+   - 熟练掌握标记（is_mastered）
+   - 易忘词自动沉淀
+   - 多维度标签筛选
+
+## 核心功能（v1.0.0 已实现）
+
+### 数据管理
+- ✅ JSON 数据格式规范
+- ✅ SQLite 数据库（版本 9）
+- ✅ 数据导入功能（JSON 文件）
+- ✅ 数据管理功能（删除、重置）
+
+### 学习功能
+- ✅ 单词卡片视图（3D 翻转动画）
+- ✅ 自评机制（已知、模糊、未知）
+- ✅ 学习队列管理（新词队列、复习队列）
+- ✅ 学习主界面
+- ✅ 学习计划配置
+
+### 复习算法
+- ✅ SM-2 算法（熟悉度等级、间隔时间计算）
+- ✅ Leitner 系统备选方案（5 个盒子）
+- ✅ 复习调度系统
+- ✅ 智能复习计划可视化（未来 5 天）
+- ✅ 分轮复习功能（每轮 50 个词）
+
+### 学习追踪
+- ✅ 学习进度追踪（记忆度计算）
+- ✅ 每日学习记录
+- ✅ 打卡系统（每日打卡、补卡）
+- ✅ 学习日历视图
+- ✅ 学习回顾功能
+- ✅ 学习统计服务
+
+### 词书管理
+- ✅ 词书创建（按年份、自定义）
+- ✅ 词书管理（查看、删除）
+- ✅ 增强的单词搜索（多维度）
+- ✅ 直接导入单词功能
+- ✅ 标签筛选功能
+
+### 用户功能
+- ✅ 用户信息管理（头像、用户名）
+- ✅ "我的"界面
+- ✅ 学习统计（见过、学过、记住了、坚持天数）
+- ✅ 提醒设置（本地通知）
+
+### 易忘词功能
+- ✅ 易忘词识别算法
+- ✅ 易忘词词书自动生成
+- ✅ 易忘词强化学习
+
+### 熟练掌握标记
+- ✅ 熟练掌握标记功能
+- ✅ 复习排除逻辑
+
+## 开发最佳实践
+
+### Python 部分
+1. **模块化设计**: 将功能封装为类或函数，提高代码复用性
+2. **配置化**: 将可配置项集中在脚本顶部，使用常量定义配置值
+3. **进度反馈**: 使用日志输出处理进度，显示统计信息
+4. **缓存机制**: 使用翻译缓存减少重复请求
+5. **数据验证**: 验证输入文件格式，检查数据完整性
+
+### Swift 部分
+1. **MVVM 架构**: 使用 ViewModel 分离业务逻辑和视图
+2. **服务层设计**: 将数据访问、导入等功能封装为服务，使用协议抽象（`*ServiceProtocol`）
+3. **错误处理**: 使用 Result 类型和自定义错误类型
+4. **类型安全**: 充分利用 Swift 的类型系统
+5. **macOS 14.0+ 要求**: 所有代码必须兼容 macOS 14.0+，可以使用 macOS 14.0+ 的原生 API
+6. **数据库版本管理**: 使用版本号管理 Schema 变更（当前版本 9）
+7. **设计原则**: 遵循单一职责、开闭原则、依赖倒置等设计原则
+
+### 关键设计决策（必须遵循）
+
+1. **数据模型设计**
+   - 所有模型实现 Codable、Identifiable、Equatable
+   - 提供 `toDatabaseRow()` 和 `init(fromDatabaseRow:)` 方法
+   - 使用 ISO 8601 格式存储日期
+
+2. **服务层设计**
+   - 使用协议抽象（`*ServiceProtocol`）
+   - 核心服务使用单例模式（DatabaseService, Theme）
+   - 完善的错误处理
+
+3. **数据库设计**
+   - 使用版本号管理 Schema 变更
+   - 为常用查询路径创建索引
+   - 使用外键约束确保数据完整性
+
+4. **UI 设计**
+   - 使用 SwiftUI
+   - 遵循 MVVM 架构
+   - 使用 Theme 系统统一管理样式
+
+## 注意事项
+
+### Python 部分
+1. **NLTK 数据下载**: 首次使用需要下载 NLTK 数据（wordnet, omw-1.4, averaged_perceptron_tagger）
+2. **网络依赖**: 在线翻译功能需要网络连接
+3. **API 限制**: 注意在线翻译服务的请求频率限制
+4. **文件格式**: 输入文件应为 Markdown 格式，包含英文文本
+5. **编码问题**: 确保所有文件使用 UTF-8 编码，避免中文乱码
+
+### Swift 部分
+1. **macOS 版本**: 所有代码必须兼容 macOS 14.0+，可以使用 macOS 14.0+ 的原生 API（如 `onKeyPress`）
+2. **JSON 格式**: 严格遵循 `docs/data_format_specification.md` 定义的 JSON 格式规范
+3. **数据库迁移**: 数据库结构变更时需要考虑数据迁移（当前版本 9）
+4. **性能优化**: 大量数据导入时使用批量操作和进度反馈
+5. **测试**: 编写单元测试和集成测试确保功能正确性
+6. **参考文档**: 开发新功能前，必须阅读 `docs/v1.0.0-reference/` 中的参考文档
+7. **设计一致性**: 新功能必须遵循现有架构设计（MVVM + Repository）
+
+### 新版本开发
+
+**开发新版本前必须：**
+1. ✅ 阅读 `docs/v1.0.0-reference/PROJECT_IMPLEMENTATION_SUMMARY.md` 了解已实现功能
+2. ✅ 阅读 `docs/v1.0.0-reference/DESIGN_DOCUMENTATION_SUMMARY.md` 理解设计决策
+3. ✅ 阅读 `docs/v1.0.0-reference/NEXT_VERSION_SETUP_GUIDE.md` 了解开发流程
+4. ✅ 参考 `.apm/Manager_Agent_Handover_File.md` 获取完整上下文
+
+**重要限制：**
+- **单用户模式**: 当前版本为单用户模式，多用户功能已预留但未实现
+- **本地存储**: 所有数据存储在本地，不支持云端同步
+- **单设备**: 不支持多设备同步
+

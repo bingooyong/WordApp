@@ -1,0 +1,362 @@
+---
+description: JSON 数据生成规范和最佳实践
+applyTo:
+  - "**/data_generator/**/*.py"
+  - "**/generate_word_data.py"
+  - "**/json_generator.py"
+  - "**/tag_extractor.py"
+  - "**/word_processor.py"
+---
+
+# JSON 数据生成规范
+
+## 概述
+
+本规范定义了从历年真题 Markdown 文件生成符合 App 导入标准的 JSON 数据文件的完整流程和规范。
+
+**参考文档**: `docs/data_format_specification.md` - JSON 数据格式规范
+
+## 数据生成流程
+
+### 1. 输入处理
+- 读取 Markdown 格式的历年真题文件（如 `2018.md`）
+- 从文件名提取标签信息（年份、题型等）
+- 加载排除词库（`docs/english/excluded_words.json`）
+
+### 2. 单词提取和处理
+- 使用正则表达式提取单词：`\b[a-z]+\b`
+- 转换为小写进行统计
+- 过滤排除词库中的基础单词
+- 统计词频
+
+### 3. 标签提取
+- 从文件名提取年份标签（如 `2018.md` → `year: [2018]`）
+- 从文件名或内容提取题型标签（如 `reading`, `translation`）
+- 根据词频判断是否为高频词（`is_high_frequency`）
+- 可选的难度标签（`difficulty`）
+
+### 4. 单词信息增强
+- 使用 NLTK WordNet 获取词性（`pos`）
+- 使用 NLTK WordNet 获取中文释义（`meanings`）
+- 在线翻译作为备选方案
+- 使用翻译缓存减少重复请求
+
+### 5. JSON 生成
+- 生成符合规范的 JSON 结构
+- 包含 `words` 数组和 `metadata` 对象
+- 验证数据完整性
+
+## JSON 格式要求
+
+### 必需字段
+
+每个单词对象必须包含：
+- `word`: 单词本身（小写字符串）
+- `frequency`: 出现频率（正整数）
+- `tags`: 标签对象（至少包含 `year` 标签）
+- `is_mastered`: 熟练掌握标记（布尔值，默认 `false`）
+
+### 可选字段
+
+- `pos`: 词性数组，如 `["n.", "adj."]`
+- `meanings`: 中文释义数组，如 `["能量", "活力"]`
+- `phonetic`: 音标字符串
+- `examples`: 例句数组
+
+### Metadata 要求
+
+```python
+metadata = {
+    "generated_at": "2024-01-15T10:30:00Z",  # ISO 8601 格式
+    "total_words": 700,  # 必须等于 words 数组长度
+    "tag_schema": {
+        "year": {
+            "type": "array",
+            "value_type": "integer",
+            "description": "单词出现的年份",
+            "range": [2010, 2025],
+            "extensible": true
+        },
+        # ... 其他标签类型定义
+    }
+}
+```
+
+## 标签提取规范
+
+### 年份标签（year）
+
+从文件名提取年份：
+
+```python
+import re
+
+def extract_year_from_filename(filename: str) -> Optional[int]:
+    """
+    从文件名提取年份
+    
+    Args:
+        filename: 文件名，如 "2018.md" 或 "2018_words.json"
+        
+    Returns:
+        年份整数，如 2018，如果未找到返回 None
+    """
+    match = re.search(r'(\d{4})', filename)
+    if match:
+        year = int(match.group(1))
+        if 2010 <= year <= 2035:  # 合理范围
+            return year
+    return None
+```
+
+### 题型标签（question_type）
+
+根据文件名或内容判断题型：
+
+```python
+def extract_question_type(filename: str, content: str) -> List[str]:
+    """
+    提取题型标签
+    
+    Returns:
+        题型数组，如 ["reading", "translation"]
+    """
+    types = []
+    
+    # 从文件名判断
+    if "reading" in filename.lower():
+        types.append("reading")
+    if "translation" in filename.lower():
+        types.append("translation")
+    
+    # 默认：如果是真题文件，通常是阅读
+    if not types:
+        types.append("reading")
+    
+    return types
+```
+
+### 高频词标签（is_high_frequency）
+
+根据词频判断：
+
+```python
+def is_high_frequency(frequency: int, threshold: int = 10) -> bool:
+    """
+    判断是否为高频词
+    
+    Args:
+        frequency: 单词出现频率
+        threshold: 高频词阈值（默认 10）
+        
+    Returns:
+        是否为高频词
+    """
+    return frequency >= threshold
+```
+
+## 代码实现示例
+
+### 主生成函数
+
+```python
+def generate_word_data(
+    input_file: str,
+    output_file: str,
+    excluded_words_file: Optional[str] = None,
+    enable_pos: bool = True,
+    enable_meanings: bool = True
+) -> None:
+    """
+    生成单词数据 JSON 文件
+    
+    Args:
+        input_file: 输入 Markdown 文件路径
+        output_file: 输出 JSON 文件路径
+        excluded_words_file: 排除词库文件路径
+        enable_pos: 是否提取词性
+        enable_meanings: 是否提取释义
+    """
+    # 1. 读取文件
+    with open(input_file, 'r', encoding='utf-8') as f:
+        content = f.read()
+    
+    # 2. 提取标签
+    filename = os.path.basename(input_file)
+    tags = tag_extractor.extract_tags_from_filename(filename)
+    
+    # 3. 加载排除词库
+    excluded_words = word_processor.load_excluded_words(excluded_words_file)
+    
+    # 4. 处理单词
+    words = word_processor.process_text_to_words(
+        content,
+        tags,
+        excluded_words=excluded_words,
+        enable_pos=enable_pos,
+        enable_meanings=enable_meanings
+    )
+    
+    # 5. 生成 metadata
+    metadata = json_generator.generate_metadata(
+        total_words=len(words),
+        tags=tags
+    )
+    
+    # 6. 生成 JSON
+    json_generator.generate_json_output(
+        words,
+        metadata,
+        output_file
+    )
+```
+
+### 单词处理
+
+```python
+def process_text_to_words(
+    text: str,
+    tags: Dict[str, Any],
+    excluded_words: Set[str],
+    enable_pos: bool = True,
+    enable_meanings: bool = True
+) -> List[Dict[str, Any]]:
+    """
+    处理文本，生成单词列表
+    
+    Returns:
+        单词字典列表，每个字典包含 word, frequency, tags 等字段
+    """
+    # 提取单词并统计
+    word_counter = extract_and_count_words(text, excluded_words)
+    
+    words = []
+    for word, frequency in word_counter.items():
+        word_dict = {
+            "word": word,
+            "frequency": frequency,
+            "tags": {
+                "year": tags.get("year", []),
+                "question_type": tags.get("question_type", []),
+                "is_high_frequency": frequency >= 10
+            },
+            "is_mastered": False
+        }
+        
+        # 可选：获取词性和释义
+        if enable_pos or enable_meanings:
+            pos, meanings = get_word_info(word)
+            if enable_pos and pos:
+                word_dict["pos"] = pos.split(", ")
+            if enable_meanings and meanings:
+                word_dict["meanings"] = meanings.split("; ")
+        
+        words.append(word_dict)
+    
+    return words
+```
+
+## 数据验证
+
+### 验证规则
+
+生成 JSON 后必须验证：
+
+1. **格式验证**: JSON 格式正确
+2. **必需字段**: 所有单词包含必需字段
+3. **数据类型**: 字段类型正确（word 是字符串，frequency 是整数等）
+4. **标签验证**: 标签值符合 tag_schema 定义
+5. **总数一致性**: `metadata.total_words` 等于 `words` 数组长度
+
+### 验证函数
+
+```python
+def validate_json_data(data: Dict[str, Any]) -> List[str]:
+    """
+    验证 JSON 数据
+    
+    Args:
+        data: 解析后的 JSON 数据
+        
+    Returns:
+        错误列表，如果为空则表示验证通过
+    """
+    errors = []
+    
+    # 检查根结构
+    if "words" not in data:
+        errors.append("缺少 'words' 字段")
+    if "metadata" not in data:
+        errors.append("缺少 'metadata' 字段")
+    
+    if "words" in data and "metadata" in data:
+        words = data["words"]
+        metadata = data["metadata"]
+        
+        # 检查总数一致性
+        if metadata.get("total_words") != len(words):
+            errors.append(f"单词总数不匹配: metadata.total_words={metadata.get('total_words')}, words.length={len(words)}")
+        
+        # 检查每个单词
+        for i, word in enumerate(words):
+            word_errors = validate_word(word, i)
+            errors.extend(word_errors)
+    
+    return errors
+
+def validate_word(word: Dict[str, Any], index: int) -> List[str]:
+    """验证单个单词对象"""
+    errors = []
+    
+    # 检查必需字段
+    required_fields = ["word", "frequency", "tags", "is_mastered"]
+    for field in required_fields:
+        if field not in word:
+            errors.append(f"单词 #{index} 缺少必需字段: {field}")
+    
+    # 检查字段类型
+    if "word" in word and not isinstance(word["word"], str):
+        errors.append(f"单词 #{index} 的 'word' 字段必须是字符串")
+    
+    if "frequency" in word and not isinstance(word["frequency"], int):
+        errors.append(f"单词 #{index} 的 'frequency' 字段必须是整数")
+    
+    # 检查标签
+    if "tags" in word:
+        tag_errors = validate_tags(word["tags"], index)
+        errors.extend(tag_errors)
+    
+    return errors
+```
+
+## 最佳实践
+
+1. **使用缓存**: 翻译结果缓存到文件，减少重复请求
+2. **批量处理**: 支持批量处理多个文件
+3. **进度反馈**: 显示处理进度和统计信息
+4. **错误处理**: 完善的错误处理和日志记录
+5. **数据验证**: 生成后验证数据完整性
+6. **文档注释**: 所有函数使用中文文档字符串
+
+## 命令行接口
+
+数据生成脚本应支持命令行参数：
+
+```python
+python generate_word_data.py \
+    --input docs/english/2018.md \
+    --output docs/english/2018_words.json \
+    --excluded-words docs/english/excluded_words.json \
+    --enable-pos \
+    --enable-meanings \
+    --verbose
+```
+
+## 注意事项
+
+1. **文件编码**: 所有文件使用 UTF-8 编码
+2. **日期格式**: `generated_at` 使用 ISO 8601 格式
+3. **标签扩展**: 支持在 tag_schema 中定义新标签类型
+4. **向后兼容**: 新版本应保持向后兼容
+5. **性能优化**: 大量数据时考虑分批处理和进度反馈
+

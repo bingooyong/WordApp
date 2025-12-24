@@ -1,0 +1,906 @@
+---
+description: 现代化布局设计规范和组件使用指南
+applyTo:
+  - "WordApp/Views/**/*.swift"
+---
+
+# 现代化布局设计规范
+
+## 概述
+
+WordApp 使用现代化的 Apple 风格布局设计系统，基于玻璃态效果（Glassmorphism）、Material 背景和响应式布局。所有新页面和重构的页面必须遵循此规范。
+
+## 核心原则
+
+### 1. 必须使用的新组件
+
+**✅ 必须使用：**
+- `GlassCardView` - 所有卡片容器
+- `.hoverEffect()` - 所有交互元素
+- `StatisticsGrid` - 统计数据展示
+- `MenuGrid` - 功能菜单展示
+- `UserProfileHeader` - 用户资料展示
+- `GlassTextField` - 所有文本输入框
+- `GlassDropdown` - 所有下拉选择器
+- `ModernButtonStyle` - 所有主要操作按钮
+- `ToastView` / `.toast()` - 所有消息提示
+- `SkeletonModifier` / `.skeleton()` - 加载状态骨架屏
+- `ConfettiView` / `CelebrationView` - 庆典效果
+- `KeyboardFocusRing` / `.keyboardFocusRing()` - macOS 键盘焦点环
+- `StudyActivityChart` - Swift Charts 图表容器
+- `EmptyStateView` - 空状态视图（SF Symbols 组合 + 浮动动画）
+
+**❌ 禁止使用：**
+- 旧的 `CardView`（除非特殊原因）
+- 扁平背景色
+- 硬编码的颜色和间距值
+
+### 2. 标准页面布局结构
+
+所有页面必须遵循以下布局结构：
+
+```swift
+NavigationStack {
+    ZStack {
+        // 1. 背景渐变（必须）
+        backgroundGradient
+        
+        // 2. 主内容
+        ScrollView {
+            VStack(spacing: 32) {
+                // 内容容器（响应式最大宽度）
+                VStack(spacing: 32) {
+                    // 页面内容
+                }
+                .padding(.horizontal, 24)
+                .padding(.vertical, 32)
+                .frame(maxWidth: 1000) // 必须限制最大宽度
+            }
+        }
+    }
+    .navigationTitle("页面标题")
+}
+```
+
+### 3. 背景渐变（标准实现）
+
+所有页面必须使用以下背景渐变：
+
+```swift
+private var backgroundGradient: some View {
+    LinearGradient(
+        colors: [
+            Color(NSColor.controlBackgroundColor),
+            Color(NSColor.controlBackgroundColor).opacity(0.8),
+            Color.blue.opacity(0.03),
+            Color.purple.opacity(0.03)
+        ],
+        startPoint: .topLeading,
+        endPoint: .bottomTrailing
+    )
+    .ignoresSafeArea()
+}
+```
+
+## 组件使用规范
+
+### GlassCardView
+
+**用途：** 所有卡片容器的基础组件
+
+**标准用法：**
+```swift
+GlassCardView(material: .regularMaterial, cornerRadius: 18, padding: 20) {
+    // 内容
+}
+```
+
+**参数规范：**
+- `material`: 默认 `.regularMaterial`，特殊场景可使用 `.thinMaterial` 或 `.thickMaterial`
+- `cornerRadius`: 默认 16-18，大卡片使用 20
+- `padding`: 默认 20，紧凑布局使用 16
+
+**必须添加悬停效果：**
+```swift
+GlassCardView { ... }
+    .hoverEffect(scale: 1.03, shadowRadius: 10)
+```
+
+### HoverEffect
+
+**用途：** 为所有交互元素添加悬停效果
+
+**标准用法：**
+```swift
+// 卡片
+.hoverEffect(scale: 1.03, shadowRadius: 10)
+
+// 按钮
+.hoverEffect(scale: 1.05, shadowRadius: 12)
+```
+
+### StatisticsGrid
+
+**用途：** 展示统计数据（2x2 网格）
+
+**标准用法：**
+```swift
+StatisticsGrid(statistics: learningStatistics)
+```
+
+**自定义列数：**
+```swift
+StatisticsGrid(
+    statistics: statistics,
+    columns: Array(repeating: GridItem(.flexible(), spacing: 16), count: 2)
+)
+```
+
+### MenuGrid
+
+**用途：** 展示功能入口（3 列网格）
+
+**标准用法：**
+```swift
+MenuGrid(
+    items: [
+        MenuItem(
+            title: "功能名称",
+            icon: "icon.name",
+            color: .blue, // 使用系统颜色
+            action: { /* 操作 */ }
+        ),
+        // ...
+    ]
+)
+```
+
+**颜色规范：**
+- `.blue` - 主要功能
+- `.indigo` - 次要功能
+- `.green` - 成功/积极
+- `.orange` - 警告/重要
+- `.red` - 错误/提醒
+
+### UserProfileHeader
+
+**用途：** 用户资料展示
+
+**标准用法：**
+```swift
+UserProfileHeader(
+    userProfile: userProfile,
+    onEditTap: {
+        showProfileEdit = true
+    }
+)
+```
+
+### GlassTextField
+
+**用途：** 所有文本输入框的基础组件，替代标准 `TextField`
+
+**标准用法：**
+```swift
+// 基础用法
+GlassTextField("占位符文本", text: $text)
+
+// 带图标
+GlassTextField("搜索单词...", text: $searchText, icon: "magnifyingglass")
+```
+
+**特性：**
+- 玻璃态背景（`Material.ultraThinMaterial`）
+- 聚焦时的蓝色发光环
+- 自动清除按钮（文本不为空时显示）
+- 悬停效果（轻微缩放）
+- 支持可选的前置图标
+
+**参数规范：**
+- `placeholder`: 占位符文本
+- `text`: 文本内容（双向绑定）
+- `icon`: 可选的左侧图标（SF Symbol 名称），例如 `"magnifyingglass"`、`"envelope"`
+
+**❌ 禁止使用：**
+- 标准 `TextField`（除非特殊原因）
+- 硬编码样式的文本输入框
+
+### GlassDropdown
+
+**用途：** 所有下拉选择器的基础组件，替代标准 `Picker`
+
+**标准用法：**
+```swift
+// 字符串选项
+GlassDropdown(options: ["选项1", "选项2", "选项3"], selection: $selectedOption)
+
+// 枚举选项（需实现 CustomStringConvertible）
+GlassDropdown(options: [.option1, .option2], selection: $selectedEnum)
+```
+
+**特性：**
+- 玻璃态背景（`Material.regularMaterial`）
+- 点击外部区域自动关闭
+- 选中标记（Checkmark）
+- 悬停高亮效果
+- 平滑的展开/收起动画
+
+**参数规范：**
+- `options`: 选项列表（必须符合 `Hashable` 和 `CustomStringConvertible`）
+- `selection`: 当前选中的值（双向绑定）
+
+**❌ 禁止使用：**
+- 标准 `Picker`（除非特殊原因）
+- 自定义下拉菜单（除非有特殊需求）
+
+### ModernButtonStyle
+
+**用途：** 所有主要操作按钮的样式
+
+**标准用法：**
+```swift
+// 基础用法
+Button("开始导入") {
+    // 操作
+}
+.buttonStyle(ModernButtonStyle())
+
+// 带图标
+Button("开始导入") {
+    // 操作
+}
+.buttonStyle(ModernButtonStyle(icon: "arrow.down.doc.fill"))
+
+// 自定义颜色
+Button("保存") {
+    // 操作
+}
+.buttonStyle(ModernButtonStyle(color: .green, icon: "checkmark.circle.fill"))
+```
+
+**特性：**
+- 渐变背景（从主色到半透明主色）
+- 白色高光层（增加质感）
+- 悬停和按下效果
+- 阴影效果（随悬停增强）
+- 支持可选图标
+
+**参数规范：**
+- `color`: 按钮颜色（默认 `.blue`）
+- `icon`: 可选的图标名称（SF Symbol）
+
+**颜色规范：**
+- `.blue` - 主要操作（默认）
+- `.green` - 成功/保存操作
+- `.red` - 删除/危险操作
+- `.indigo` - 次要操作
+
+**❌ 禁止使用：**
+- 标准 `.bordered` 按钮样式（除非次要操作）
+- 硬编码样式的按钮
+
+### ToastView / .toast()
+
+**用途：** 全局消息提示，替代 Alert 用于非关键消息
+
+**标准用法：**
+```swift
+// 使用修饰符（推荐）
+struct MyView: View {
+    @State private var showToast = false
+    
+    var body: some View {
+        Button("显示提示") {
+            showToast = true
+        }
+        .toast(
+            isPresenting: $showToast,
+            type: .success,
+            message: "操作成功！"
+        )
+    }
+}
+
+// 直接使用 ToastView（高级用法）
+ToastView(
+    message: "消息内容",
+    type: .success,
+    isPresenting: $showToast,
+    duration: 2.0
+)
+```
+
+**Toast 类型：**
+- `.success` - 成功消息（绿色，checkmark 图标）
+- `.error` - 错误消息（红色，xmark 图标）
+- `.info` - 信息消息（蓝色，info 图标）
+
+**参数规范：**
+- `isPresenting`: 控制显示的绑定（双向）
+- `type`: Toast 类型（`.success` / `.error` / `.info`）
+- `message`: 消息内容
+- `duration`: 显示时长（秒，默认 2.0）
+
+**特性：**
+- 胶囊形状，显示在屏幕底部中央
+- 从底部滑入动画
+- 自动隐藏（可配置时长）
+- 非侵入式（允许点击穿透）
+- 玻璃态背景（`.regularMaterial`）
+
+**使用场景：**
+- ✅ 操作成功/失败提示
+- ✅ 数据保存提示
+- ✅ 非关键错误提示
+- ❌ 关键错误（使用 Alert）
+- ❌ 需要用户确认的操作（使用 Alert）
+
+### SkeletonModifier / .skeleton()
+
+**用途：** 加载状态骨架屏，`view.redacted(reason: .placeholder)` 的增强版
+
+**标准用法：**
+```swift
+// 使用修饰符
+Text("内容")
+    .skeleton(isLoading: isLoading, width: 200, height: 20)
+
+// 使用 SkeletonText（推荐）
+if isLoading {
+    SkeletonText(width: 0.8, height: 16)
+} else {
+    Text("内容")
+}
+
+// 使用 SkeletonIcon
+if isLoading {
+    SkeletonIcon(size: 40)
+} else {
+    Image(systemName: "star.fill")
+}
+```
+
+**特性：**
+- 闪烁动画（从 leading 到 trailing）
+- 使用 `Color.white.opacity(0.1)` 和 `Color.white.opacity(0.3)` 保持玻璃效果
+- 连续动画：`withAnimation(.linear(duration: 1.5).repeatForever(autoreverses: false))`
+- 圆角矩形占位符
+
+**参数规范：**
+- `isLoading`: 是否显示骨架屏
+- `width`: 骨架占位符的宽度（nil 表示使用原始宽度，SkeletonText 使用百分比 0.0-1.0）
+- `height`: 骨架占位符的高度（SkeletonText/SkeletonIcon 使用固定值）
+
+**❌ 禁止使用：**
+- `.redacted(reason: .placeholder)`（应使用 `.skeleton()`）
+
+### ConfettiView / CelebrationView
+
+**用途：** 庆典效果，用于成功完成学习目标等场景
+
+**标准用法：**
+```swift
+// 使用 CelebrationView（推荐，包含完整效果）
+CelebrationView(
+    isActive: $showCelebration,
+    title: "恭喜完成今日学习目标！",
+    subtitle: "你已经掌握了 50 个新单词",
+    iconName: "trophy.fill",
+    iconColor: .yellow
+)
+
+// 直接使用 ConfettiView（高级用法）
+ConfettiView(
+    isActive: $showConfetti,
+    colors: [Theme.Colors.primary, .purple, Theme.Colors.success],
+    particleCount: 50,
+    duration: 2.0
+)
+```
+
+**特性：**
+- 纸屑效果（使用 SwiftUI Canvas 实现）
+- 动画图标（弹跳和脉冲效果）
+- 发光效果（GlassCardView 阴影增强）
+- 自动触发和隐藏
+
+**参数规范：**
+- `isActive`: 是否显示效果（双向绑定）
+- `title`: 标题文本
+- `subtitle`: 副标题文本（可选）
+- `iconName`: 图标名称（SF Symbol，默认 "trophy.fill"）
+- `iconColor`: 图标颜色（默认黄色）
+- `colors`: 纸屑颜色列表（默认使用主题颜色）
+- `particleCount`: 粒子数量（默认 50）
+- `duration`: 动画时长（秒，默认 2.0）
+
+### KeyboardFocusRing / .keyboardFocusRing()
+
+**用途：** macOS 键盘焦点环样式，用于键盘导航时的视觉反馈
+
+**标准用法：**
+```swift
+// 使用修饰符
+@FocusState private var isFocused: Bool
+
+GlassCardView {
+    Text("可聚焦的内容")
+}
+.keyboardFocusRing(isFocused: $isFocused)
+
+// 自定义样式
+.keyboardFocusRing(
+    isFocused: $isFocused,
+    color: .green,
+    lineWidth: 3,
+    cornerRadius: 20,
+    shadowRadius: 12
+)
+```
+
+**特性：**
+- 使用主色和透明度（`color.opacity(0.6)`）
+- 阴影效果（`color.opacity(0.3)`）
+- 自动与 `@FocusState` 集成
+- 符合 macOS 设计规范
+
+**参数规范：**
+- `isFocused`: 焦点状态绑定（`@FocusState`）
+- `color`: 焦点环颜色（默认 `Theme.Colors.primary`）
+- `lineWidth`: 焦点环宽度（默认 3）
+- `cornerRadius`: 焦点环圆角半径（可选）
+- `shadowRadius`: 阴影半径（默认 8）
+
+**❌ 禁止使用：**
+- 硬编码焦点环样式（应使用 `.keyboardFocusRing()`）
+
+### StudyActivityChart
+
+**用途：** Swift Charts 图表容器，专门适配 Glassmorphism 设计
+
+**标准用法：**
+```swift
+// 从 DailyLearningRecord 创建
+let records: [DailyLearningRecord] = // ... 获取数据
+let dataPoints = records.toActivityDataPoints()
+
+StudyActivityChart(
+    dataPoints: dataPoints,
+    title: "最近 7 天学习活动"
+)
+```
+
+**特性：**
+- 使用 `GlassCardView` 作为容器
+- `AreaMark` 和渐变填充（从主色到透明）
+- `RuleMark` 在悬停时显示单词数量
+- 透明背景以显示 Material 效果
+- `.chartAnimate()` 加载动画
+
+**参数规范：**
+- `dataPoints`: 学习活动数据点列表
+- `title`: 图表标题（默认 "学习活动"）
+
+**设计细节：**
+- 渐变：从 `Theme.Colors.primary.opacity(0.6)` 到 `Theme.Colors.primary.opacity(0.0)`
+- 插值方法：`catmullRom`（平滑曲线）
+- 背景：透明（`Color.clear`）
+- 动画：使用 `.chartAnimate()` 实现平滑过渡
+
+### SkeletonModifier / .skeleton()
+
+**用途：** 加载状态骨架屏，`view.redacted(reason: .placeholder)` 的增强版
+
+**标准用法：**
+```swift
+// 使用修饰符
+Text("内容")
+    .skeleton(isLoading: isLoading, width: 200, height: 20)
+
+// 使用 SkeletonText（推荐）
+if isLoading {
+    SkeletonText(width: 0.8, height: 16)
+} else {
+    Text("内容")
+}
+
+// 使用 SkeletonIcon
+if isLoading {
+    SkeletonIcon(size: 40)
+} else {
+    Image(systemName: "star.fill")
+}
+```
+
+**参数规范：**
+- `isLoading`: 是否显示骨架屏
+- `width`: 骨架占位符的宽度（nil 表示使用原始宽度，SkeletonText 使用百分比 0.0-1.0）
+- `height`: 骨架占位符的高度（SkeletonText/SkeletonIcon 使用固定值）
+
+**特性：**
+- 闪烁动画（从 leading 到 trailing）
+- 使用 `Color.white.opacity(0.1)` 和 `Color.white.opacity(0.3)` 保持玻璃效果
+- 连续动画：`withAnimation(.linear(duration: 1.5).repeatForever(autoreverses: false))`
+- 圆角矩形占位符
+
+**❌ 禁止使用：**
+- `.redacted(reason: .placeholder)`（应使用 `.skeleton()`）
+
+### ConfettiView / CelebrationView
+
+**用途：** 庆典效果，用于成功完成学习目标等场景
+
+**标准用法：**
+```swift
+// 使用 CelebrationView（推荐，包含完整效果）
+CelebrationView(
+    isActive: $showCelebration,
+    title: "恭喜完成今日学习目标！",
+    subtitle: "你已经掌握了 50 个新单词",
+    iconName: "trophy.fill",
+    iconColor: .yellow
+)
+
+// 直接使用 ConfettiView（高级用法）
+ConfettiView(
+    isActive: $showConfetti,
+    colors: [Theme.Colors.primary, .purple, Theme.Colors.success],
+    particleCount: 50,
+    duration: 2.0
+)
+```
+
+**参数规范：**
+- `isActive`: 是否显示效果（双向绑定）
+- `title`: 标题文本
+- `subtitle`: 副标题文本（可选）
+- `iconName`: 图标名称（SF Symbol，默认 "trophy.fill"）
+- `iconColor`: 图标颜色（默认黄色）
+- `colors`: 纸屑颜色列表（默认使用主题颜色）
+- `particleCount`: 粒子数量（默认 50）
+- `duration`: 动画时长（秒，默认 2.0）
+
+**特性：**
+- 纸屑效果（使用 SwiftUI Canvas 实现）
+- 动画图标（弹跳和脉冲效果）
+- 发光效果（GlassCardView 阴影增强）
+- 自动触发和隐藏
+
+### KeyboardFocusRing / .keyboardFocusRing()
+
+**用途：** macOS 键盘焦点环样式，用于键盘导航时的视觉反馈
+
+**标准用法：**
+```swift
+// 使用修饰符
+@FocusState private var isFocused: Bool
+
+GlassCardView {
+    Text("可聚焦的内容")
+}
+.keyboardFocusRing(isFocused: $isFocused)
+
+// 自定义样式
+.keyboardFocusRing(
+    isFocused: $isFocused,
+    color: .green,
+    lineWidth: 3,
+    cornerRadius: 20,
+    shadowRadius: 12
+)
+```
+
+**参数规范：**
+- `isFocused`: 焦点状态绑定（`@FocusState`）
+- `color`: 焦点环颜色（默认 `Theme.Colors.primary`）
+- `lineWidth`: 焦点环宽度（默认 3）
+- `cornerRadius`: 焦点环圆角半径（可选，nil 表示使用视图的圆角）
+- `shadowRadius`: 阴影半径（默认 8）
+
+**特性：**
+- 使用主色和透明度（`color.opacity(0.6)`）
+- 阴影效果（`color.opacity(0.3)`）
+- 自动与 `@FocusState` 集成
+- 符合 macOS 设计规范
+
+**❌ 禁止使用：**
+- 硬编码焦点环样式（应使用 `.keyboardFocusRing()`）
+
+### StudyActivityChart
+
+**用途：** Swift Charts 图表容器，专门适配 Glassmorphism 设计
+
+**标准用法：**
+```swift
+// 从 DailyLearningRecord 创建
+let records: [DailyLearningRecord] = // ... 获取数据
+let dataPoints = records.toActivityDataPoints()
+
+StudyActivityChart(
+    dataPoints: dataPoints,
+    title: "最近 7 天学习活动"
+)
+
+// 或直接使用数据点
+let dataPoints = [
+    StudyActivityDataPoint(date: Date(), wordCount: 25),
+    // ...
+]
+
+StudyActivityChart(dataPoints: dataPoints)
+```
+
+**参数规范：**
+- `dataPoints`: 学习活动数据点列表
+- `title`: 图表标题（默认 "学习活动"）
+
+**特性：**
+- 使用 `GlassCardView` 作为容器
+- `AreaMark` 和渐变填充（从主色到透明）
+- `RuleMark` 在悬停时显示单词数量
+- 透明背景以显示 Material 效果
+- `.chartAnimate()` 加载动画
+- 支持悬停交互（`onContinuousHover`）
+
+**设计细节：**
+- 渐变：从 `Theme.Colors.primary.opacity(0.6)` 到 `Theme.Colors.primary.opacity(0.0)`
+- 插值方法：`catmullRom`（平滑曲线）
+- 背景：透明（`Color.clear`）
+- 动画：使用 `.chartAnimate()` 实现平滑过渡
+
+## 字体规范
+
+### 标题字体
+
+```swift
+// 大标题（用户资料）
+.font(.system(.title, design: .rounded))
+.fontWeight(.semibold)
+
+// 章节标题
+.font(.system(.title2, design: .rounded))
+.fontWeight(.semibold)
+
+// 卡片标题
+.font(.system(.title3, design: .rounded))
+.fontWeight(.medium)
+```
+
+### 正文字体
+
+```swift
+// 正文
+.font(.system(.body))
+
+// 副标题
+.font(.system(.subheadline))
+
+// 小字
+.font(.system(.caption))
+```
+
+### 数字字体
+
+```swift
+// 大数字（统计数据）
+.font(.system(size: 36, weight: .bold, design: .rounded))
+
+// 中等数字
+.font(.system(size: 28, weight: .medium, design: .rounded))
+```
+
+**重要：** 所有数字必须使用 `.rounded` 设计！
+
+## 颜色规范
+
+### 图标颜色渐变
+
+所有图标必须使用渐变效果：
+
+```swift
+Image(systemName: icon)
+    .foregroundStyle(
+        LinearGradient(
+            colors: [color, color.opacity(0.7)],
+            startPoint: .topLeading,
+            endPoint: .bottomTrailing
+        )
+    )
+    .symbolRenderingMode(.hierarchical) // 必须使用
+```
+
+### 系统颜色使用
+
+**✅ 推荐：**
+- `.blue` - 主要操作
+- `.indigo` - 次要功能
+- `.green` - 成功状态
+- `.orange` - 警告/重要
+- `.red` - 错误/提醒
+
+**❌ 避免：**
+- 硬编码颜色值
+- 自定义颜色（除非必要）
+
+## 间距规范
+
+### 标准间距
+
+```swift
+// 章节间距
+VStack(spacing: 32) { ... }
+
+// 卡片间距
+LazyVGrid(columns: ..., spacing: 16) { ... }
+
+// 内容内边距
+.padding(.horizontal, 24)
+.padding(.vertical, 32)
+```
+
+### 卡片内间距
+
+```swift
+// 标准卡片
+GlassCardView(padding: 20) { ... }
+
+// 紧凑卡片
+GlassCardView(padding: 16) { ... }
+```
+
+## 圆角规范
+
+```swift
+// 标准卡片
+cornerRadius: 16-18
+
+// 大卡片
+cornerRadius: 20
+
+// 小元素
+cornerRadius: 8-12
+```
+
+## 阴影规范
+
+```swift
+// 标准阴影（GlassCardView 默认）
+shadowRadius: 5
+shadowColor: .black.opacity(0.1)
+
+// 悬停阴影
+shadowRadius: 10-12
+shadowColor: .black.opacity(0.15)
+```
+
+## 响应式设计
+
+### 最大宽度限制
+
+所有内容容器必须限制最大宽度：
+
+```swift
+.frame(maxWidth: 1000)
+```
+
+### 网格列数
+
+```swift
+// 统计数据（2 列）
+Array(repeating: GridItem(.flexible(), spacing: 16), count: 2)
+
+// 功能菜单（3 列）
+Array(repeating: GridItem(.flexible(), spacing: 16), count: 3)
+```
+
+## 动画规范
+
+### 悬停动画
+
+所有悬停效果必须使用 Spring 动画：
+
+```swift
+.animation(.spring(response: 0.3, dampingFraction: 0.7), value: isHovered)
+```
+
+### 缩放效果
+
+```swift
+// 卡片
+scale: 1.03
+
+// 按钮
+scale: 1.05
+```
+
+## Preview 规范
+
+所有组件和视图必须包含 `#Preview`：
+
+```swift
+#Preview {
+    ExampleView()
+        .frame(width: 1000, height: 800)
+        .background(
+            LinearGradient(
+                colors: [.blue.opacity(0.05), .purple.opacity(0.05)],
+                startPoint: .topLeading,
+                endPoint: .bottomTrailing
+            )
+        )
+}
+```
+
+## 迁移检查清单
+
+重构现有页面时，必须检查：
+
+- [ ] 使用 `GlassCardView` 替换所有 `CardView`
+- [ ] 使用 `GlassTextField` 替换所有 `TextField`
+- [ ] 使用 `GlassDropdown` 替换所有 `Picker`
+- [ ] 使用 `ModernButtonStyle` 替换主要操作按钮
+- [ ] 使用 `.toast()` 替换非关键的 Alert 提示
+- [ ] 添加 `.hoverEffect()` 到所有交互元素
+- [ ] 使用标准背景渐变
+- [ ] 限制内容最大宽度为 1000px
+- [ ] 使用 `.rounded` 字体设计（特别是数字）
+- [ ] 图标使用渐变和 `.hierarchical` 模式
+- [ ] 添加 `#Preview` 支持
+- [ ] 使用标准间距和圆角值
+
+## 参考实现
+
+**完整示例：**
+- `WordApp/Views/MyView.swift` - 标准页面布局
+
+**组件位置：**
+- `WordApp/Views/Components/GlassCardView.swift`
+- `WordApp/Views/Components/HoverEffect.swift`
+- `WordApp/Views/Components/UserProfileHeader.swift`
+- `WordApp/Views/Components/StatisticsGrid.swift`
+- `WordApp/Views/Components/MenuGrid.swift`
+- `WordApp/Views/Components/GlassTextField.swift`
+- `WordApp/Views/Components/GlassDropdown.swift`
+- `WordApp/Views/Components/ModernButtonStyle.swift`
+- `WordApp/Views/Components/ToastView.swift`
+- `WordApp/Views/Components/SkeletonView.swift`
+- `WordApp/Views/Components/ConfettiView.swift`
+- `WordApp/Views/Components/CelebrationView.swift`
+- `WordApp/Views/Components/KeyboardFocusRing.swift`
+- `WordApp/Views/Components/StudyActivityChart.swift`
+- `WordApp/Views/Components/EmptyStateView.swift`
+
+**文档：**
+- `docs/modern-layout-design.md` - 完整设计文档
+
+## 禁止事项
+
+**❌ 绝对禁止：**
+
+1. 使用旧的 `CardView`（除非有特殊原因）
+2. 使用标准 `TextField`（除非特殊原因，应使用 `GlassTextField`）
+3. 使用标准 `Picker`（除非特殊原因，应使用 `GlassDropdown`）
+4. 使用标准 `.bordered` 按钮样式作为主要操作（应使用 `ModernButtonStyle`）
+5. 使用 Alert 显示非关键消息（应使用 `.toast()`）
+6. 扁平背景色（`.background(Theme.Colors.background)`）
+7. 硬编码颜色值（如 `Color(red: 0.5, green: 0.5, blue: 0.5)`）
+8. 无悬停效果的交互元素
+9. 无最大宽度限制的内容容器
+10. 非 `.rounded` 设计的数字字体
+11. 单一颜色的图标（必须使用渐变）
+12. 无 `#Preview` 的组件
+
+## 例外情况
+
+以下情况可以例外：
+
+1. **性能关键路径**：如果 Material 效果影响性能，可以使用 `.thinMaterial`
+2. **特殊设计需求**：如果设计有特殊要求，需要先讨论
+3. **兼容性**：如果必须兼容旧版本，可以保留旧代码但标记为废弃
+
+## 更新日志
+
+- **v1.3.0** (2024-12-23): 添加 EmptyStateView 组件规范
+- **v1.2.0** (2024-12-23): 添加 SkeletonModifier、ConfettiView、CelebrationView、KeyboardFocusRing、StudyActivityChart 组件规范
+- **v1.1.0** (2024-12-23): 添加 GlassTextField、GlassDropdown、ModernButtonStyle、ToastView 组件规范
+- **v1.0.0** (2024-12-23): 初始版本，建立现代化布局设计规范

@@ -1,0 +1,162 @@
+# Cursor 规则文件说明
+
+本目录包含项目的 Cursor AI 规则文件，使用模块化方式组织，便于维护和扩展。
+
+## 规则文件列表
+
+### 核心规则（总是应用）
+
+#### 1. `project-overview.mdc`
+- **应用范围**: 所有文件（`alwaysApply: true`）
+- **内容**: 项目概述、技术栈、项目结构、数据流程、开发最佳实践、注意事项、v1.0.0 完成状态
+
+#### 2. `v1.0.0-reference.mdc`
+- **应用范围**: 所有文件（`alwaysApply: true`）
+- **内容**: v1.0.0 版本参考文档位置、关键信息速查、关键设计决策、新版本开发流程
+
+#### 3. `file-handling.mdc`
+- **应用范围**: 所有文件（`alwaysApply: true`）
+- **内容**: 文件处理规范、路径处理、编码、异常处理、大文件处理、**禁止主动创建文档文件**
+
+### Python 相关规则
+
+#### 4. `python-coding-standards.mdc`
+- **应用范围**: 所有 Python 文件（`**/*.py`）
+- **内容**: Python 编码规范、类型提示、文档字符串、命名规范、错误处理
+
+#### 5. `word-processing.mdc`
+- **应用范围**: 单词处理相关脚本
+  - `**/generate_word_stats.py`
+  - `**/filter_words_by_count.py`
+  - `**/process_words.py`
+  - `**/*word*.py`
+- **内容**: 单词统计、单词过滤、格式化输出
+
+#### 6. `translation-cache.mdc`
+- **应用范围**: 翻译相关脚本
+  - `**/generate_word_stats.py`
+  - `**/*translation*.py`
+  - `**/*translate*.py`
+- **内容**: 单词翻译策略、NLTK WordNet 使用、在线翻译、缓存管理
+
+#### 7. `json-data-generation.mdc`
+- **应用范围**: JSON 数据生成相关脚本
+  - `**/data_generator/**/*.py`
+  - `**/generate_word_data.py`
+  - `**/json_generator.py`
+  - `**/tag_extractor.py`
+  - `**/word_processor.py`
+- **内容**: JSON 数据生成规范、标签提取、数据验证、格式要求
+
+#### 8. `ai-integration.mdc`
+- **应用范围**: AI 相关脚本
+  - `**/*ai*.py`
+  - `**/*openai*.py`
+  - `**/*gpt*.py`
+- **内容**: AI 服务集成、OpenAI API、智能推荐、成本控制
+
+### Swift 相关规则
+
+#### 9. `swift-coding-standards.mdc`
+- **应用范围**: 所有 Swift 文件（`**/*.swift`）
+- **内容**: Swift 编码规范、命名规范、文档注释、错误处理、SwiftUI 视图、macOS 14.0+ 要求
+
+#### 10. `swift-app-architecture.mdc`
+- **应用范围**: WordApp 目录下的所有 Swift 文件（`WordApp/**/*.swift`）
+- **内容**: MVVM 架构设计、服务层设计、数据流、数据库设计、测试策略
+
+## Frontmatter 说明
+
+每个规则文件使用 YAML frontmatter 来指定应用范围：
+
+```yaml
+---
+description: 规则描述
+alwaysApply: true          # 是否总是应用（对所有文件）
+applyTo:                   # 应用到哪些文件（glob 模式）
+  - "**/*.py"
+  - "**/specific_file.py"
+---
+```
+
+### 应用规则
+
+1. **`alwaysApply: true`**: 该规则总是应用，无论文件类型
+2. **`applyTo`**: 指定文件路径模式（支持 glob），只有匹配的文件才会应用该规则
+3. 如果同时设置了 `alwaysApply: true` 和 `applyTo`，`alwaysApply` 优先
+
+## 项目结构说明
+
+### Python 数据分析工具
+- 位置: `docs/`, `data_generator/`
+- 功能: 从历年真题提取单词，生成 JSON 数据文件
+- 主要脚本: `generate_word_data.py`, `word_manager.py`
+
+### macOS 背单词 App
+- 位置: `WordApp/`
+- 功能: 导入 JSON 数据，提供背单词学习功能
+- 技术栈: SwiftUI + SQLite.swift
+- 最低版本: macOS 14.0
+
+### 数据格式规范
+- 文档: `docs/data_format_specification.md`
+- 标签系统: `docs/tag_system_design.md`
+- JSON 格式: 包含 `words` 数组和 `metadata` 对象
+
+## 添加新规则
+
+1. 在 `.cursor/rules/` 目录下创建新的 `.mdc` 文件（**必须使用 `.mdc` 后缀**）
+2. 添加 frontmatter 指定应用范围
+3. 编写规则内容（Markdown 格式）
+4. 在本 README 中添加说明
+
+## 示例：创建新规则
+
+```markdown
+---
+description: 测试相关规范
+applyTo:
+  - "**/*test*.py"
+  - "**/tests/**/*.py"
+---
+
+# 测试规范
+
+测试相关的内容...
+```
+
+## 重要注意事项
+
+### v1.0.0 版本状态
+- ✅ **v1.0.0 版本已完成并归档**
+- ✅ 所有主要功能已实现（10 个阶段，69 个任务）
+- ✅ 归档位置：`.apm/archive/v1.0.0/`（163 个文件）
+- ✅ 关键文档位置：`docs/v1.0.0-reference/`
+- ⚠️ **开发新功能前，必须阅读 `docs/v1.0.0-reference/` 中的必读文档**
+
+### macOS 兼容性
+- ✅ **所有 Swift 代码必须兼容 macOS 14.0+**
+- 可以使用 macOS 14.0+ 的原生 API（如 `onKeyPress`, `onChange(of:initial:_:)` 等）
+- 无需维护 macOS 13.0 的兼容性代码
+
+### JSON 数据格式
+- 严格遵循 `docs/data_format_specification.md` 定义的格式
+- 所有必需字段必须包含
+- 标签值必须符合 tag_schema 定义
+
+### 代码规范
+- Python: 使用中文文档字符串，类型提示，UTF-8 编码
+- Swift: 使用 Swift 文档注释，遵循 MVVM 架构，完善的错误处理
+- **新功能必须遵循现有架构设计（MVVM + Repository）**
+
+### 数据库设计
+- **当前数据库版本：** 9
+- 使用版本号管理 Schema 变更
+- 为常用查询路径创建索引
+- 使用外键约束确保数据完整性
+
+### ⚠️ 禁止主动创建文档文件
+- **除非用户明确要求，否则绝对不要在工程目录中创建任何文档文件（.md, .txt, .rst 等）**
+- 专注于代码实现，通过代码注释说明功能
+- 参考 `file-handling.mdc` 了解详细规则
+

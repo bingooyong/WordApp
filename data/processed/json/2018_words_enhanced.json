@@ -1,0 +1,9147 @@
+{
+  "words": [
+    {
+      "word": "text",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "curious",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "stephen",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "koziatek",
+      "frequency": 6,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "feels",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "almost",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "justify",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "efforts",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "students",
+      "frequency": 6,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "better",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "future",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mr",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "part",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "something",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "pioneering",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "teacher",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "new",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "hampshire",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "high",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "school",
+      "frequency": 9,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "learning",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "books",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "tests",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mechanical",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "memorization",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "practical",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "accepted",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "wisdom",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "able",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "name",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "president",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "united",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "states",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "utterly",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "overwhelmed",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "broken",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "bike",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "chain",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "everything",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "nothing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "necessarily",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "gained",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "forcing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "geometry",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "graffitied",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "desk",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "stuck",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "generations",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "discarded",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "chewing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "gum",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "assembling",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "bicycle",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "found",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "kind",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "insidious",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "prejudice",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "working",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "hands",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "seen",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mark",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "inferiority",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "family",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vocational",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "education",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "stereotype",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "kids",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "academically",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "says",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "hand",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "viewpoint",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "logical",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "product",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "america",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "evolution",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "manufacturing",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "economic",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "engine",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "once",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "job",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "security",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "economy",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "offered",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "graduates",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "largely",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "evaporated",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "principle",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "rightfully",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "headlong",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "push",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "bachelor",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "degrees",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "subtle",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "devaluing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "anything",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "misses",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "important",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "point",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "thing",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "american",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "needs",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "yes",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "degree",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "opens",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "moredoors",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "buteven",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "percent",
+      "frequency": 7,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "jobs",
+      "frequency": 6,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "country",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "middle",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "skill",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "construction",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "workers",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "adequately",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "trained",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "words",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "class",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "turned",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "political",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "head",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "frustrated",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "opportunity",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "defined",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vanishing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "obvious",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "solution",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "staring",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "face",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "gap",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "aren",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "equipped",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "manchester",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "technology",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "trying",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "fill",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "wake",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "becomes",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "size",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "fits",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "risk",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "overlooking",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "nation",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "diversity",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "gifts",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mentioned",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "lack",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "academic",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "training",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ability",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "spirit",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "exists",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "stereotyped",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mind",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "no",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "career",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "motivation",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "financially",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "disadvantaged",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "successful",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "infer",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "paragraph",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "used",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "opportunities",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "big",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "financial",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "concerns",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "entitled",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "educational",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "privileges",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "reluctant",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "bachelors",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "helps",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "lot",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "narrow",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "indicates",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "overvaluing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "higher",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "expected",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "yield",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "workforce",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "author",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "attitude",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "toward",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "described",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "tolerant",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cautious",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "supportive",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "disappointed",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "fossil",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "fuels",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "coal",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "oil",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "gas",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "generate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "roughly",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "world",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "energy",
+      "frequency": 18,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "supply",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "clearer",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ever",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "belongs",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "renewable",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "sources",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "wind",
+      "frequency": 10,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "solar",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "renewables",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "picking",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "momentum",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "around",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "account",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "half",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "power",
+      "frequency": 11,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "going",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "line",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "growth",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "stems",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "commitment",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "governments",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "farsighted",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "businesses",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "fund",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cleaner",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "increasingly",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "story",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "plummetingprices",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "especially",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cost",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "panels",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "dropped",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "turbines",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "close",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "third",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "past",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "years",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "parts",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "principal",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "source",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "scotland",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "example",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "provide",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "enough",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "electricity",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "homes",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "therest",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "takes",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "notably",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "china",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "europe",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "seeing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "remarkable",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "shift",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "march",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "first",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "accounted",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "generated",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "reported",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "information",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "administration",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "trump",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "underlined",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "path",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "recent",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "speech",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "iowa",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "dismissed",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "unreliable",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "message",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "dot",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "fields",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "state",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "generation",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "tech",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "giants",
+      "frequency": 8,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "microsoft",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "attracted",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "availability",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "clean",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "data",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "centers",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "question",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "happens",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "doesn",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "blow",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "sun",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "shine",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "provided",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "quick",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "down",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "skeptics",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "boost",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "storage",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "capacity",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "batteries",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "making",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "flowing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "clock",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "likely",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "advance",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "driven",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vehicle",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "manufacturers",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "placing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "bets",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "battery",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "powered",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "electric",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vehicles",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cars",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "rarity",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "roads",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "massive",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "investment",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "picture",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "rapidly",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "coming",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "long",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "way",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "trend",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "lines",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "spiking",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "pace",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "appears",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "speeding",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "perhaps",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "meaningful",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "effect",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "slowing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "climate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "washington",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "promote",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "alternative",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "global",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "thought",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "word",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "plummeting",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "para",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "closest",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "meaning",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "stabilizing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "changing",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "falling",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "rising",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "according",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "progressing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "extensive",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "faces",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "challenges",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "proved",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "impractical",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "learned",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "widely",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "replaced",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "investing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "shortage",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ofthe",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "following",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "true",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "paragraphs",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "application",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "boosted",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "commonly",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "car",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "continuous",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "becoming",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "reality",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "sustainable",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "exploitation",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "remain",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "difficult",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "inferred",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "last",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "closer",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "countries",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "accelerate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "environmental",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "really",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "encouraged",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "government",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "competitive",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "regard",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ambition",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "digital",
+      "frequency": 11,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "astonishing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "amazon",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "announced",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "purchase",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "upmarket",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "grocery",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "whole",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "foods",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ago",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "facebook",
+      "frequency": 9,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "paid",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "acquire",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "whatsapp",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "messaging",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "service",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "physical",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "intricate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "finely",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "detailed",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "web",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "users",
+      "frequency": 7,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "friendships",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "social",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "lives",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "promised",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "european",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "commission",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "link",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "phone",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "numbers",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "identities",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "broke",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "promise",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "soon",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "deal",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "went",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "without",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "knowing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "messages",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "knowledge",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "sent",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "enormously",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "revealing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "journalist",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "party",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "whip",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "makeup",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "groups",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "theresa",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "enemies",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "currentlyplotting",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "value",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "shops",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "owns",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "records",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "customers",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "purchased",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "competition",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "law",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "address",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "imbalances",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "clumsy",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "slow",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "compared",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "within",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "problem",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "addressed",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "remedied",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vanished",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "marketplace",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "abuses",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "deeper",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "conceptual",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "presently",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "interpreted",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "deals",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "disadvantage",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "consumers",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "services",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "don",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "people",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "advertising",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "google",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "virtual",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "dominate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "media",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "entertainment",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "companies",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "re",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "selling",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "convert",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "benefit",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ants",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "farm",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "bugs",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "called",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "aphidsfor",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "honeydew",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "feed",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "farms",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "predatory",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "insects",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "away",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "aphids",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "gmail",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "keeps",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "spammers",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "out",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "inboxes",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "human",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "democratic",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "relationship",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "sides",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "acquired",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "products",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "user",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "assets",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "quality",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "linking",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "worsen",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "disputes",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mess",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "customer",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "pose",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mislead",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "market",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "powers",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "imbalance",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "legal",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cannot",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "hardly",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "protect",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "reliable",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "generally",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "advertisers",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "analogy",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "illustrate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "business",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "model",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "between",
+      "frequency": 5,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "typical",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "pattern",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "giant",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "benefits",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "combat",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "trap",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "putting",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "premium",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "busy",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cal",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "newport",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "deep",
+      "frequency": 6,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "rules",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "focused",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "success",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "distracted",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "recommends",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "building",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "habit",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "focus",
+      "frequency": 6,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "distraction",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "number",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "approaches",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mastering",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "art",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "lengthy",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "retreats",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "dedicated",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "specific",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "task",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "developing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "daily",
+      "frequency": 6,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ritual",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "taking",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "journalistic",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "approach",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "seizing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "moments",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "day",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "whichever",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "key",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "determine",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "length",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "stick",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "deepscheduling",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "constant",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "interruptions",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "done",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "given",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ishould",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "scheduled",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "next",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "month",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "calendar",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "iwould",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "doctor",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "appointment",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "meeting",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "writes",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "getting",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "rethink",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "prioritize",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "particular",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "craft",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "lists",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "tim",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "harford",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "messy",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "disorder",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "transform",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "points",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "study",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "early",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "divided",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "undergraduates",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "advised",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "monthly",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "goals",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "activities",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "others",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "told",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "plan",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "detail",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "researchers",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "assumed",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "structured",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "plans",
+      "frequency": 4,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "effective",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "came",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "execution",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "tasks",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "wrong",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "demotivated",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "argues",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "inevitable",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "distractions",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "often",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "render",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "list",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ineffective",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "leaving",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "room",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "improvisation",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "reap",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "best",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "results",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "order",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "embrace",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "downtime",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "suggests",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "lazy",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "idleness",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vacation",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "indulgence",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vice",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "indispensable",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "brain",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "vitamin",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "body",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "paradoxically",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "necessary",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "srini",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "pillay",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "assistant",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "professor",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "psychiatry",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "harvard",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "medical",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "believes",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "counter",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "intuitive",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "productivity",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "due",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "brains",
+      "frequency": 3,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "operate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "switch",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "unfocused",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "tend",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "efficient",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "realise",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "complete",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "unfocus",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "circuits",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "immediate",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "seize",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "minute",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cited",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "shows",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "actually",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "increase",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "efficiency",
+      "frequency": 2,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "schedules",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "studying",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "motivated",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "fruitful",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "desirable",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mental",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "major",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "contributor",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "health",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "save",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "essential",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "factor",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "accomplishing",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "result",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "psychological",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "canbring",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "greater",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "aimed",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "balance",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "urgency",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "mainly",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "ways",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "relieve",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "tension",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "life",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "eliminating",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    },
+    {
+      "word": "cause",
+      "frequency": 1,
+      "tags": {
+        "year": [
+          2018
+        ],
+        "question_type": [
+          "reading"
+        ]
+      },
+      "is_mastered": false
+    }
+  ],
+  "metadata": {
+    "generated_at": "2025-12-22T15:35:17Z",
+    "total_words": 700,
+    "tag_schema": {
+      "year": {
+        "type": "array",
+        "value_type": "integer",
+        "description": "单词出现的年份",
+        "range": [
+          2010,
+          2035
+        ],
+        "extensible": true
+      },
+      "question_type": {
+        "type": "array",
+        "value_type": "string",
+        "description": "单词出现的题型",
+        "enum": [
+          "reading",
+          "translation",
+          "cloze"
+        ],
+        "extensible": true
+      },
+      "difficulty": {
+        "type": "array",
+        "value_type": "string",
+        "description": "单词难度等级",
+        "enum": [
+          "easy",
+          "medium",
+          "hard"
+        ],
+        "extensible": false
+      },
+      "is_high_frequency": {
+        "type": "boolean",
+        "description": "是否为高频词",
+        "extensible": false
+      }
+    }
+  }
+}

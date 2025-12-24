@@ -1,0 +1,116 @@
+---
+description: 文件处理规范和最佳实践
+alwaysApply: true
+---
+
+# 文件处理规范
+
+## 路径处理
+
+1. **使用 `os.path.join()`**: 构建路径，支持跨平台
+   ```python
+   import os
+   file_path = os.path.join(script_dir, "docs", "english", "2010.md")
+   ```
+
+2. **使用 `pathlib`** (推荐): 更现代的路径处理方式
+   ```python
+   from pathlib import Path
+   file_path = Path(script_dir) / "docs" / "english" / "2010.md"
+   ```
+
+## 文件编码
+
+所有文本文件读写使用 `encoding='utf-8'`:
+
+```python
+# 读取文件
+with open(file_path, 'r', encoding='utf-8') as f:
+    content = f.read()
+
+# 写入文件
+with open(file_path, 'w', encoding='utf-8') as f:
+    f.write(content)
+```
+
+## 文件检查
+
+读取文件前检查文件是否存在：
+
+```python
+import os
+
+if not os.path.exists(file_path):
+    raise FileNotFoundError(f"文件不存在: {file_path}")
+
+# 或使用 pathlib
+from pathlib import Path
+file_path = Path(file_path)
+if not file_path.exists():
+    raise FileNotFoundError(f"文件不存在: {file_path}")
+```
+
+## 异常处理
+
+文件操作时进行适当的异常处理：
+
+```python
+try:
+    with open(file_path, 'r', encoding='utf-8') as f:
+        content = f.read()
+except FileNotFoundError:
+    print(f"文件未找到: {file_path}")
+    return None
+except PermissionError:
+    print(f"没有权限访问文件: {file_path}")
+    return None
+except UnicodeDecodeError:
+    print(f"文件编码错误: {file_path}")
+    return None
+```
+
+## 大文件处理
+
+处理大文件时考虑流式处理：
+
+```python
+# 逐行读取
+with open(large_file, 'r', encoding='utf-8') as f:
+    for line in f:
+        process_line(line)
+
+# 分块读取
+chunk_size = 1024 * 1024  # 1MB
+with open(large_file, 'r', encoding='utf-8') as f:
+    while True:
+        chunk = f.read(chunk_size)
+        if not chunk:
+            break
+        process_chunk(chunk)
+```
+
+## ⚠️ 重要：禁止主动创建文档文件
+
+**除非用户明确要求，否则绝对不要在工程目录中创建任何文档文件（.md, .txt, .rst 等）。**
+
+### 禁止创建的文件类型
+- ❌ 故障排除文档（TROUBLESHOOTING.md, FIXES_SUMMARY.md 等）
+- ❌ 使用指南（HOW_TO_*.md, GUIDE.md 等）
+- ❌ 临时说明文档（*.md, *.txt）
+- ❌ 检查脚本（*.sh, *.py 等用于文档生成的脚本）
+
+### 允许的情况
+- ✅ 用户明确要求创建文档文件
+- ✅ 项目必需的配置文件（如 README.md，如果项目需要）
+- ✅ 代码内的文档注释（这是必需的，不是独立文件）
+
+### 原则
+1. **专注于代码实现**：只创建和修改代码文件
+2. **代码即文档**：通过代码注释说明功能，而不是创建独立文档
+3. **用户主导**：只有在用户明确要求时才创建文档文件
+
+### 如果遇到问题需要说明
+- 在代码注释中说明
+- 在对话中直接说明，不要创建文档文件
+- 如果用户要求，再创建文档文件
+

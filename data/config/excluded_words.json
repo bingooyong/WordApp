@@ -1,0 +1,52 @@
+{
+  "description": "排除的基础单词词库 - 这些是最基本的单词，通常不需要学习",
+  "version": "1.0",
+  "categories": {
+    "articles": {
+      "description": "冠词",
+      "words": ["a", "an", "the"]
+    },
+    "pronouns": {
+      "description": "代词",
+      "words": ["i", "you", "he", "she", "it", "we", "they", "this", "that", "these", "those", "my", "your", "his", "her", "its", "our", "their", "me", "him", "us", "them"]
+    },
+    "auxiliary_verbs": {
+      "description": "助动词和情态动词",
+      "words": ["am", "is", "are", "was", "were", "been", "being", "have", "has", "had", "do", "does", "did", "will", "would", "could", "should", "may", "might", "must", "can"]
+    },
+    "prepositions": {
+      "description": "常用介词",
+      "words": ["in", "on", "at", "to", "for", "of", "with", "by", "from", "up", "about", "into", "through", "during", "including", "until", "against", "among", "throughout", "despite", "towards", "upon", "concerning", "to", "of", "in", "for", "on", "with", "at", "by", "from", "up", "about", "into", "through", "during"]
+    },
+    "conjunctions": {
+      "description": "连词",
+      "words": ["and", "or", "but", "so", "yet", "nor", "for", "as", "if", "when", "while", "because", "although", "though", "since", "until", "unless", "where", "wherever", "before", "after"]
+    },
+    "adverbs": {
+      "description": "常用副词",
+      "words": ["not", "very", "too", "also", "only", "just", "even", "still", "already", "yet", "more", "most", "less", "well", "much", "many", "some", "any", "all", "both", "each", "every", "other", "another", "such", "so", "as", "than", "then", "now", "here", "there", "where", "when", "why", "how"]
+    },
+    "question_words": {
+      "description": "疑问词",
+      "words": ["what", "which", "who", "whom", "whose", "where", "when", "why", "how"]
+    },
+    "common_verbs": {
+      "description": "最常用的动词",
+      "words": ["be", "have", "do", "say", "get", "make", "go", "know", "think", "take", "see", "come", "want", "use", "find", "give", "tell", "work", "call", "try", "ask", "need", "feel", "become", "leave", "put", "mean", "keep", "let", "begin", "seem", "help", "show", "hear", "play", "run", "move", "like", "live", "believe", "bring", "happen", "write", "sit", "stand", "lose", "pay", "meet", "include", "continue", "set", "learn", "change", "lead", "understand", "watch", "follow", "stop", "create", "speak", "read", "allow", "add", "spend", "grow", "open", "walk", "win", "offer", "remember", "love", "consider", "appear", "buy", "wait", "serve", "die", "send", "build", "stay", "fall", "cut", "reach", "kill", "raise", "pass", "sell", "decide", "return", "explain", "develop", "carry", "break", "receive", "agree", "support", "hit", "produce", "eat", "cover", "catch", "draw", "choose"]
+    },
+    "single_letters": {
+      "description": "单个字母（通常是选择题选项）",
+      "words": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+    },
+    "numbers": {
+      "description": "数字",
+      "words": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety", "hundred", "thousand", "million", "billion"]
+    },
+    "user_selected": {
+      "description": "用户选中的需要排除的单词",
+      "words": ["the", "to", "a", "of", "is", "in", "and", "that", "for", "it", "as", "d", "are", "b", "c", "be", "not", "s", "by", "but", "more", "time", "can", "have", "our", "they"]
+    }
+  },
+  "notes": "可以随时添加或删除单词。所有单词都应该是小写形式。"
+}
+

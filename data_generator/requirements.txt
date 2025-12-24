@@ -1,0 +1,18 @@
+# Python 依赖包列表
+# MBA 考研英语背单词项目
+
+# 核心依赖
+deep-translator>=1.11.4  # 在线翻译服务（Google Translator 等）
+nltk>=3.9.2              # 自然语言处理（词性标注、词形还原）
+beautifulsoup4>=4.14.3   # HTML/文档解析
+requests>=2.32.5         # HTTP 请求（用于 API 调用）
+
+# 可选依赖（用于数据处理）
+tqdm>=4.67.1             # 进度条显示
+
+# 注意：
+# - NLTK 数据需要单独下载（首次运行时自动下载）
+#   nltk.download('wordnet')
+#   nltk.download('omw-1.4')
+#   nltk.download('averaged_perceptron_tagger')
+

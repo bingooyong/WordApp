@@ -1,0 +1,116 @@
+{
+  "words": [
+    {
+      "word": "energy",
+      "frequency": 18,
+      "tags": {
+        "year": [2018, 2019],
+        "question_type": ["reading"],
+        "difficulty": ["medium"],
+        "is_high_frequency": true
+      },
+      "pos": ["n.", "adj."],
+      "meanings": ["能量", "活力"],
+      "phonetic": "/ˈɛnəd͡ʒi/",
+      "examples": [
+        "The energy is important.",
+        "Renewable energy sources are becoming more popular."
+      ],
+      "is_mastered": false
+    },
+    {
+      "word": "digital",
+      "frequency": 11,
+      "tags": {
+        "year": [2018, 2019],
+        "question_type": ["reading"],
+        "difficulty": ["easy"],
+        "is_high_frequency": true
+      },
+      "pos": ["adj.", "n."],
+      "meanings": ["数字的", "数字设备"],
+      "phonetic": "/ˈdɪd͡ʒɪtəɫ/",
+      "examples": [
+        "Digital technology has changed our lives."
+      ],
+      "is_mastered": false
+    },
+    {
+      "word": "power",
+      "frequency": 11,
+      "tags": {
+        "year": [2018],
+        "question_type": ["reading", "translation"],
+        "difficulty": ["medium"],
+        "is_high_frequency": false
+      },
+      "pos": ["n.", "v."],
+      "meanings": ["力量", "权力", "电力"],
+      "phonetic": "/ˈpaʊər/",
+      "examples": [
+        "Wind power is a clean energy source."
+      ],
+      "is_mastered": true
+    },
+    {
+      "word": "wind",
+      "frequency": 10,
+      "tags": {
+        "year": [2018],
+        "question_type": ["reading"],
+        "difficulty": ["easy"],
+        "is_high_frequency": false
+      },
+      "pos": ["n.", "v."],
+      "meanings": ["风", "缠绕"],
+      "phonetic": "/wɪnd/",
+      "is_mastered": false
+    },
+    {
+      "word": "facebook",
+      "frequency": 9,
+      "tags": {
+        "year": [2018],
+        "question_type": ["reading"],
+        "difficulty": ["easy"],
+        "is_high_frequency": false
+      },
+      "pos": ["n."],
+      "meanings": ["Facebook（社交网络平台）"],
+      "is_mastered": false
+    }
+  ],
+  "metadata": {
+    "generated_at": "2024-01-15T10:30:00Z",
+    "total_words": 5,
+    "tag_schema": {
+      "year": {
+        "type": "array",
+        "value_type": "integer",
+        "description": "单词出现的年份",
+        "range": [2010, 2025],
+        "extensible": true
+      },
+      "question_type": {
+        "type": "array",
+        "value_type": "string",
+        "description": "单词出现的题型",
+        "enum": ["reading", "translation", "cloze"],
+        "extensible": true
+      },
+      "difficulty": {
+        "type": "array",
+        "value_type": "string",
+        "description": "单词难度等级",
+        "enum": ["easy", "medium", "hard"],
+        "extensible": false
+      },
+      "is_high_frequency": {
+        "type": "boolean",
+        "description": "是否为高频词",
+        "extensible": false
+      }
+    }
+  }
+}
+

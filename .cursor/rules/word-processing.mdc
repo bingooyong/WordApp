@@ -1,0 +1,205 @@
+---
+description: 单词处理功能开发指南
+applyTo:
+  - "**/generate_word_stats.py"
+  - "**/filter_words_by_count.py"
+  - "**/process_words.py"
+  - "**/*word*.py"
+---
+
+# 单词处理功能开发指南
+
+## 单词统计功能
+
+### 提取单词
+
+从 Markdown 格式的阅读材料中提取单词：
+
+```python
+import re
+from collections import Counter
+
+def count_words_in_text(text: str) -> Counter:
+    """
+    统计文本中的单词频率
+    
+    Args:
+        text: 输入文本
+        
+    Returns:
+        单词计数器对象
+    """
+    # 转换为小写
+    text = text.lower()
+    # 使用正则表达式匹配单词：\b[a-z]+\b
+    words = re.findall(r'\b[a-z]+\b', text)
+    return Counter(words)
+```
+
+### 生成统计报告
+
+生成 Markdown 格式的统计报告：
+
+```python
+def generate_markdown_report(counter: Counter, output_path: str, title: str) -> None:
+    """
+    生成 Markdown 格式的单词统计报告
+    
+    Args:
+        counter: 单词计数器
+        output_path: 输出文件路径
+        title: 报告标题
+    """
+    total_words = sum(counter.values())
+    unique_words = len(counter)
+    
+    with open(output_path, 'w', encoding='utf-8') as f:
+        f.write(f"# {title}\n\n")
+        f.write(f"**总单词数**: {total_words}\n")
+        f.write(f"**唯一单词数**: {unique_words}\n\n")
+        f.write("| 排名 | 单词 | 次数 |\n")
+        f.write("| --- | --- | --- |\n")
+        
+        # 按次数降序，单词升序排序
+        sorted_words = sorted(counter.items(), key=lambda x: (-x[1], x[0]))
+        
+        for rank, (word, count) in enumerate(sorted_words, 1):
+            f.write(f"| {rank} | {word} | {count} |\n")
+```
+
+## 单词过滤功能
+
+### 从表格提取数据
+
+从 Markdown 表格中提取单词和词频：
+
+```python
+import re
+from typing import List, Tuple
+
+def extract_words_with_count(content: str) -> List[Tuple[str, int]]:
+    """
+    从 Markdown 表格中提取单词和次数
+    
+    Args:
+        content: 文件内容
+        
+    Returns:
+        单词和次数的元组列表 [(word, count), ...]
+    """
+    word_count_list = []
+    # 匹配表格行：| 排名 | 单词 | 次数 |
+    pattern = r'^\|\s*\d+\s*\|\s*(\S+)\s*\|\s*(\d+)\s*\|'
+    
+    for line in content.split('\n'):
+        match = re.match(pattern, line.strip())
+        if match:
+            word = match.group(1)
+            count = int(match.group(2))
+            word_count_list.append((word, count))
+    
+    return word_count_list
+```
+
+### 按词频过滤
+
+支持按词频范围过滤（最小/最大词频）：
+
+```python
+def filter_by_count(
+    word_count_list: List[Tuple[str, int]], 
+    min_count: Optional[int] = None, 
+    max_count: Optional[int] = None
+) -> List[str]:
+    """
+    按次数过滤单词
+    
+    Args:
+        word_count_list: 单词和次数的元组列表
+        min_count: 最小词频阈值（>=此值，None表示不限制）
+        max_count: 最大词频阈值（<=此值，None表示不限制）
+        
+    Returns:
+        过滤后的单词列表
+    """
+    filtered_words = []
+    for word, count in word_count_list:
+        if min_count is not None and count < min_count:
+            continue
+        if max_count is not None and count > max_count:
+            continue
+        filtered_words.append(word)
+    return filtered_words
+```
+
+### 格式化输出
+
+格式化输出（每行指定数量单词）：
+
+```python
+def format_words(words: List[str], words_per_line: int = 1000) -> str:
+    """
+    格式化单词：用空格分割，每行最多指定数量单词
+    
+    Args:
+        words: 单词列表
+        words_per_line: 每行最多单词数
+        
+    Returns:
+        格式化后的字符串
+    """
+    result_lines = []
+    
+    # 按每行最多 words_per_line 个单词分组
+    for i in range(0, len(words), words_per_line):
+        chunk = words[i:i + words_per_line]
+        line = ' '.join(chunk)
+        result_lines.append(line)
+    
+    return '\n'.join(result_lines)
+```
+
+## 处理流程示例
+
+```python
+class WordFrequencyFilter:
+    """词频过滤器"""
+    
+    def __init__(
+        self, 
+        input_file: str, 
+        output_file: str, 
+        min_count: Optional[int] = None, 
+        max_count: Optional[int] = None,
+        words_per_line: int = 1000
+    ):
+        self.input_file = input_file
+        self.output_file = output_file
+        self.min_count = min_count
+        self.max_count = max_count
+        self.words_per_line = words_per_line
+    
+    def process(self) -> None:
+        """执行处理流程"""
+        # 1. 读取文件
+        with open(self.input_file, 'r', encoding='utf-8') as f:
+            content = f.read()
+        
+        # 2. 提取单词和次数
+        word_count_list = extract_words_with_count(content)
+        
+        # 3. 过滤单词
+        filtered_words = filter_by_count(
+            word_count_list, 
+            self.min_count, 
+            self.max_count
+        )
+        
+        # 4. 格式化
+        formatted_content = format_words(filtered_words, self.words_per_line)
+        
+        # 5. 写入文件
+        with open(self.output_file, 'w', encoding='utf-8') as f:
+            f.write(formatted_content)
+```
+

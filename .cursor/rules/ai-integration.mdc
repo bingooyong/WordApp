@@ -1,0 +1,227 @@
+---
+description: AI 集成和未来扩展方向
+applyTo:
+  - "**/*ai*.py"
+  - "**/*openai*.py"
+  - "**/*gpt*.py"
+---
+
+# AI 集成指南
+
+## AI 服务集成
+
+### OpenAI API 集成
+
+用于生成 MBA 考试相关的例句和更准确的单词释义：
+
+```python
+import openai
+from typing import List, Optional
+
+# 配置 API Key（从环境变量读取）
+openai.api_key = os.getenv("OPENAI_API_KEY")
+
+def generate_example_sentence(word: str, context: str = "MBA exam") -> Optional[str]:
+    """
+    使用 AI 生成单词例句
+    
+    Args:
+        word: 要生成例句的单词
+        context: 上下文（如 "MBA exam"）
+        
+    Returns:
+        生成的例句，失败返回 None
+    """
+    try:
+        response = openai.ChatCompletion.create(
+            model="gpt-3.5-turbo",
+            messages=[
+                {"role": "system", "content": "你是一个英语教学助手，专门为 MBA 考研英语提供帮助。"},
+                {"role": "user", "content": f"请为单词 '{word}' 生成一个适合 MBA 考研英语考试的例句，并提供中文翻译。"}
+            ],
+            max_tokens=150
+        )
+        return response.choices[0].message.content
+    except Exception as e:
+        print(f"生成例句失败: {e}")
+        return None
+```
+
+### 单词记忆建议
+
+使用 AI 生成单词记忆技巧和联想：
+
+```python
+def generate_memory_tip(word: str, meaning: str) -> Optional[str]:
+    """
+    生成单词记忆技巧
+    
+    Args:
+        word: 单词
+        meaning: 中文释义
+        
+    Returns:
+        记忆技巧，失败返回 None
+    """
+    try:
+        response = openai.ChatCompletion.create(
+            model="gpt-3.5-turbo",
+            messages=[
+                {"role": "system", "content": "你是一个英语学习助手，擅长提供单词记忆技巧。"},
+                {"role": "user", "content": f"请为单词 '{word}'（{meaning}）提供一个记忆技巧或联想方法。"}
+            ],
+            max_tokens=100
+        )
+        return response.choices[0].message.content
+    except Exception as e:
+        print(f"生成记忆技巧失败: {e}")
+        return None
+```
+
+## 智能推荐功能
+
+### 高频考点单词识别
+
+分析历年真题，识别高频考点单词：
+
+```python
+def analyze_word_trends(word_stats_files: List[str]) -> Dict[str, int]:
+    """
+    分析历年真题单词趋势
+    
+    Args:
+        word_stats_files: 历年单词统计文件列表
+        
+    Returns:
+        单词出现年份统计字典
+    """
+    word_years = {}
+    
+    for file_path in word_stats_files:
+        year = extract_year_from_filename(file_path)
+        words = extract_words_from_stats(file_path)
+        
+        for word in words:
+            if word not in word_years:
+                word_years[word] = []
+            word_years[word].append(year)
+    
+    # 统计每个单词出现的年份数
+    word_frequency = {word: len(years) for word, years in word_years.items()}
+    
+    return word_frequency
+```
+
+### 备考重点报告生成
+
+生成备考重点报告：
+
+```python
+def generate_study_report(
+    word_frequency: Dict[str, int],
+    min_years: int = 3
+) -> str:
+    """
+    生成备考重点报告
+    
+    Args:
+        word_frequency: 单词出现年份统计
+        min_years: 最少出现年份数（用于筛选重点单词）
+        
+    Returns:
+        Markdown 格式的报告
+    """
+    # 筛选高频单词
+    key_words = {
+        word: count 
+        for word, count in word_frequency.items() 
+        if count >= min_years
+    }
+    
+    # 按频率排序
+    sorted_words = sorted(key_words.items(), key=lambda x: -x[1])
+    
+    report = "# MBA 考研英语重点单词报告\n\n"
+    report += f"**重点单词数**: {len(sorted_words)}\n\n"
+    report += "| 排名 | 单词 | 出现年份数 |\n"
+    report += "| --- | --- | --- |\n"
+    
+    for rank, (word, count) in enumerate(sorted_words, 1):
+        report += f"| {rank} | {word} | {count} |\n"
+    
+    return report
+```
+
+## 环境变量配置
+
+使用环境变量管理 API Key：
+
+```python
+import os
+from dotenv import load_dotenv
+
+# 加载 .env 文件
+load_dotenv()
+
+# 获取 API Key
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+```
+
+创建 `.env` 文件（不要提交到版本控制）：
+
+```
+OPENAI_API_KEY=your_api_key_here
+```
+
+## 错误处理和重试
+
+实现重试机制处理 API 调用失败：
+
+```python
+import time
+from functools import wraps
+
+def retry_on_failure(max_retries: int = 3, delay: float = 1.0):
+    """
+    重试装饰器
+    
+    Args:
+        max_retries: 最大重试次数
+        delay: 重试延迟（秒）
+    """
+    def decorator(func):
+        @wraps(func)
+        def wrapper(*args, **kwargs):
+            for attempt in range(max_retries):
+                try:
+                    return func(*args, **kwargs)
+                except Exception as e:
+                    if attempt == max_retries - 1:
+                        raise
+                    print(f"尝试 {attempt + 1} 失败，{delay} 秒后重试...")
+                    time.sleep(delay)
+            return None
+        return wrapper
+    return decorator
+
+@retry_on_failure(max_retries=3, delay=1.0)
+def call_ai_api(prompt: str) -> str:
+    """调用 AI API（带重试）"""
+    # API 调用逻辑
+    pass
+```
+
+## 成本控制
+
+1. **缓存 AI 结果**: 将 AI 生成的内容缓存到文件
+2. **批量处理**: 批量生成内容，减少 API 调用次数
+3. **使用更便宜的模型**: 对于简单任务使用 gpt-3.5-turbo 而非 gpt-4
+4. **限制 token 数量**: 设置合理的 max_tokens
+
+## 未来扩展方向
+
+1. **个性化学习计划**: 根据用户学习进度生成个性化学习计划
+2. **智能错题分析**: 分析用户错题，推荐相关单词和练习
+3. **语音识别**: 集成语音识别，支持口语练习
+4. **自适应学习**: 根据用户掌握情况动态调整学习内容
+

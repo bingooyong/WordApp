@@ -1,0 +1,828 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B918ED0A5C84F99F0907B40 /* LearningPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6D6732F301D5B5011483819 /* LearningPlan.swift */; };
+		0BF94FF2DA4C3F7D55E9CD42 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5493755060018040785FBE61 /* HelpView.swift */; };
+		0F484CF552607901159185E1 /* ReviewScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF936C0C63D4C64BF0625789 /* ReviewScheduler.swift */; };
+		184FC7E122A7F18A94FCCCD7 /* UserFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B52DA8651CCBCCB36994CDF /* UserFeedback.swift */; };
+		227F2D95A3B1C8F9EEC00D56 /* DifficultWordLearningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B37569ABDA3CBB1DD11401A5 /* DifficultWordLearningView.swift */; };
+		23EADC7A40FBB2BBDC1E2D9F /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA66B98AB4CA781FC22CD25C /* Tag.swift */; };
+		257CC519898035E0665CA9A1 /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2B53851DE2663912D867C1 /* DatabaseService.swift */; };
+		36BD579CC205F28434A4D844 /* project.yml in Resources */ = {isa = PBXBuildFile; fileRef = 291AFECB067A965289225D39 /* project.yml */; };
+		3769C208AE3DE97195DBB4D6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F237F47022EFE2B2EAFF4CB /* ContentView.swift */; };
+		3BBA333D0A8D78A9D197B5AE /* WordApp.xcodeproj in Resources */ = {isa = PBXBuildFile; fileRef = 00D5A802F07D994B284D3AB4 /* WordApp.xcodeproj */; };
+		3BDC9E03AE446E6FC9FDA3DE /* LeitnerAlgorithm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8047FB6E6819CAE7CD1795DF /* LeitnerAlgorithm.swift */; };
+		4C5C8440DBABB9C160BCEB62 /* DeckService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8A80C154065942BBB87EF19 /* DeckService.swift */; };
+		4E5585B5005637E57F27EDA5 /* DifficultWordDeckService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAB33310A849BE2B8B83E7F3 /* DifficultWordDeckService.swift */; };
+		4FCA73354232272E81519D10 /* DifficultWordDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA89A148DC9D005F5C29518B /* DifficultWordDetector.swift */; };
+		54982AEDA57C54A7E00FE62A /* LearningQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C27836A76B4CC98C102A9E5 /* LearningQueue.swift */; };
+		5C4A9802BA271F95F0E12066 /* TagTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DCA2A142217E4DEA83C11BB /* TagTypes.swift */; };
+		5D780CED0A8F37B50FFD2934 /* LearningPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFBE1592AC1381EE753E5DDF /* LearningPlanView.swift */; };
+		5E230895F89CDBE571D451AE /* CreateDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C1A631AB59014DAFF777AC /* CreateDeckView.swift */; };
+		602E77A8A3162C57C7D6E588 /* LearningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172F3D2416417E9710F506C9 /* LearningView.swift */; };
+		6C37E42E03D78D45998D9B8F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA4AF7ED00DC8700E6ECB544 /* Theme.swift */; };
+		700851102EFAAB7B001ECEE7 /* ImmersiveWordCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7008510F2EFAAB7B001ECEE7 /* ImmersiveWordCard.swift */; };
+		703AF61A2EFAD0D000A2B1E1 /* WordListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 703AF6192EFAD0D000A2B1E1 /* WordListViewModel.swift */; };
+		703AF61C2EFAD58F00A2B1E1 /* ModernButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 703AF61B2EFAD58F00A2B1E1 /* ModernButtonStyle.swift */; };
+		703AF61E2EFAE35500A2B1E1 /* SortPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 703AF61D2EFAE35500A2B1E1 /* SortPickerView.swift */; };
+		70E9C5242EFA5A9D00281C0E /* LearningTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C51E2EFA5A9D00281C0E /* LearningTask.swift */; };
+		70E9C5252EFA5A9D00281C0E /* ReviewPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5202EFA5A9D00281C0E /* ReviewPlan.swift */; };
+		70E9C5262EFA5A9D00281C0E /* DailyLearningRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C51C2EFA5A9D00281C0E /* DailyLearningRecord.swift */; };
+		70E9C5272EFA5A9D00281C0E /* ReviewRound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5212EFA5A9D00281C0E /* ReviewRound.swift */; };
+		70E9C5282EFA5A9D00281C0E /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5222EFA5A9D00281C0E /* UserProfile.swift */; };
+		70E9C5292EFA5A9D00281C0E /* WordLearningRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5232EFA5A9D00281C0E /* WordLearningRecord.swift */; };
+		70E9C52A2EFA5A9D00281C0E /* ReminderSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C51F2EFA5A9D00281C0E /* ReminderSettings.swift */; };
+		70E9C52B2EFA5A9D00281C0E /* CheckInRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C51B2EFA5A9D00281C0E /* CheckInRecord.swift */; };
+		70E9C52C2EFA5A9D00281C0E /* LearningStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C51D2EFA5A9D00281C0E /* LearningStatistics.swift */; };
+		70E9C5392EFA5AA600281C0E /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5332EFA5AA600281C0E /* ReminderService.swift */; };
+		70E9C53A2EFA5AA600281C0E /* ReviewPlanService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5342EFA5AA600281C0E /* ReviewPlanService.swift */; };
+		70E9C53B2EFA5AA600281C0E /* LearningTaskService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5322EFA5AA600281C0E /* LearningTaskService.swift */; };
+		70E9C53C2EFA5AA600281C0E /* UserProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5362EFA5AA600281C0E /* UserProfileService.swift */; };
+		70E9C53D2EFA5AA600281C0E /* WordImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5372EFA5AA600281C0E /* WordImportService.swift */; };
+		70E9C53E2EFA5AA600281C0E /* WordLearningRecordService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5382EFA5AA600281C0E /* WordLearningRecordService.swift */; };
+		70E9C53F2EFA5AA600281C0E /* EnhancedWordSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C52F2EFA5AA600281C0E /* EnhancedWordSearchService.swift */; };
+		70E9C5402EFA5AA600281C0E /* CheckInService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C52D2EFA5AA600281C0E /* CheckInService.swift */; };
+		70E9C5412EFA5AA600281C0E /* LearningCalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5302EFA5AA600281C0E /* LearningCalendarService.swift */; };
+		70E9C5422EFA5AA600281C0E /* DailyLearningRecordService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C52E2EFA5AA600281C0E /* DailyLearningRecordService.swift */; };
+		70E9C5432EFA5AA600281C0E /* LearningStatisticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5312EFA5AA600281C0E /* LearningStatisticsService.swift */; };
+		70E9C5442EFA5AA600281C0E /* ReviewRoundService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5352EFA5AA600281C0E /* ReviewRoundService.swift */; };
+		70E9C5552EFA5AB200281C0E /* MyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5502EFA5AB200281C0E /* MyView.swift */; };
+		70E9C5562EFA5AB200281C0E /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5472EFA5AB200281C0E /* ErrorView.swift */; };
+		70E9C5582EFA5AB200281C0E /* WordListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C54B2EFA5AB200281C0E /* WordListView.swift */; };
+		70E9C5592EFA5AB200281C0E /* TagFilterPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5492EFA5AB200281C0E /* TagFilterPanel.swift */; };
+		70E9C55A2EFA5AB200281C0E /* ReviewPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5522EFA5AB200281C0E /* ReviewPlanView.swift */; };
+		70E9C55B2EFA5AB200281C0E /* LinearProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5482EFA5AB200281C0E /* LinearProgressView.swift */; };
+		70E9C55C2EFA5AB200281C0E /* ReviewRoundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5532EFA5AB200281C0E /* ReviewRoundView.swift */; };
+		70E9C55D2EFA5AB200281C0E /* LearningTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C54F2EFA5AB200281C0E /* LearningTaskView.swift */; };
+		70E9C55E2EFA5AB200281C0E /* ReminderSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5512EFA5AB200281C0E /* ReminderSettingsView.swift */; };
+		70E9C55F2EFA5AB200281C0E /* TagFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C54A2EFA5AB200281C0E /* TagFilterView.swift */; };
+		70E9C5602EFA5AB200281C0E /* UserProfileEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5542EFA5AB200281C0E /* UserProfileEditView.swift */; };
+		70E9C5612EFA5AB200281C0E /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5452EFA5AB200281C0E /* CardView.swift */; };
+		70E9C5622EFA5AB200281C0E /* DeckSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5462EFA5AB200281C0E /* DeckSelectionView.swift */; };
+		70E9C5632EFA5AB200281C0E /* LearningReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C54E2EFA5AB200281C0E /* LearningReviewView.swift */; };
+		70E9C5662EFA6B9300281C0E /* MasteryFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5652EFA6B9300281C0E /* MasteryFilter.swift */; };
+		70E9C56C2EFA7B5C00281C0E /* GlassCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5672EFA7B5C00281C0E /* GlassCardView.swift */; };
+		70E9C56D2EFA7B5C00281C0E /* StatisticsGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C56A2EFA7B5C00281C0E /* StatisticsGrid.swift */; };
+		70E9C56E2EFA7B5C00281C0E /* HoverEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5682EFA7B5C00281C0E /* HoverEffect.swift */; };
+		70E9C56F2EFA7B5C00281C0E /* MenuGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5692EFA7B5C00281C0E /* MenuGrid.swift */; };
+		70E9C5702EFA7B5C00281C0E /* UserProfileHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C56B2EFA7B5C00281C0E /* UserProfileHeader.swift */; };
+		70E9C5722EFA803300281C0E /* StudyCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5712EFA803300281C0E /* StudyCalendarView.swift */; };
+		70E9C5742EFA812600281C0E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5732EFA812600281C0E /* SettingsView.swift */; };
+		70E9C5772EFA83BC00281C0E /* GlassDropdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5752EFA83BC00281C0E /* GlassDropdown.swift */; };
+		70E9C5782EFA83BC00281C0E /* ModernButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5762EFA83BC00281C0E /* ModernButtonStyle.swift */; };
+		70E9C57B2EFA851F00281C0E /* GlassTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5792EFA851F00281C0E /* GlassTextField.swift */; };
+		70E9C57C2EFA851F00281C0E /* ToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C57A2EFA851F00281C0E /* ToastView.swift */; };
+		70E9C5802EFA87F400281C0E /* SkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C57F2EFA87F400281C0E /* SkeletonView.swift */; };
+		70E9C5812EFA87F400281C0E /* CelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C57D2EFA87F400281C0E /* CelebrationView.swift */; };
+		70E9C5822EFA87F400281C0E /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C57E2EFA87F400281C0E /* ConfettiView.swift */; };
+		70E9C5852EFA8A6900281C0E /* KeyboardShortcutHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5832EFA8A6900281C0E /* KeyboardShortcutHandler.swift */; };
+		70E9C5862EFA8A6900281C0E /* StudyActivityChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5842EFA8A6900281C0E /* StudyActivityChart.swift */; };
+		70E9C5892EFA908100281C0E /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5882EFA908100281C0E /* MenuBarView.swift */; };
+		70E9C58D2EFA92A500281C0E /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C58A2EFA92A500281C0E /* EmptyStateView.swift */; };
+		70E9C58E2EFA92A500281C0E /* KeyboardFocusRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C58B2EFA92A500281C0E /* KeyboardFocusRing.swift */; };
+		70E9C58F2EFA92A500281C0E /* WordCardContextMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C58C2EFA92A500281C0E /* WordCardContextMenu.swift */; };
+		70E9C5912EFA97F500281C0E /* MenuBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5902EFA97F500281C0E /* MenuBarViewModel.swift */; };
+		70E9C5932EFAA5D900281C0E /* WordbookCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5922EFAA5D900281C0E /* WordbookCarousel.swift */; };
+		70E9C5962EFAA5E400281C0E /* WordbookPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5952EFAA5E400281C0E /* WordbookPickerView.swift */; };
+		70E9C5972EFAA5E400281C0E /* TaskManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5942EFAA5E400281C0E /* TaskManagementView.swift */; };
+		70E9C5992EFAA74C00281C0E /* StudyDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C5982EFAA74C00281C0E /* StudyDashboardView.swift */; };
+		70E9C59B2EFAA75300281C0E /* StudyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E9C59A2EFAA75300281C0E /* StudyViewModel.swift */; };
+		75DEEF69FED2C7AD20F27556 /* UserFeedbackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106AEC15130B8AD50B332568 /* UserFeedbackService.swift */; };
+		7A2F4F1A99A73E6C072C9B91 /* WordRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BE9DC59BC403F0547E2DC5A /* WordRepository.swift */; };
+		7B741B40E5DC2D8136462691 /* BatchMarkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A5005F6B04491030455CDC /* BatchMarkView.swift */; };
+		88CE92B3988027EB3CBEE0A5 /* DeckManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C58FD2DE60E51F62CF0B4B /* DeckManagementView.swift */; };
+		8FDF3C9CE30A5542CE607D97 /* BaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E16BCBCAEF483E5E7A0071 /* BaseViewModel.swift */; };
+		912D1BE7777D8E8B5C1B9176 /* JSONImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88B6C91F61F4BF2B9DF75AA1 /* JSONImportService.swift */; };
+		99FACE03A72600B597BC7E99 /* WordAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A008DF3491A8E66A2021752 /* WordAppApp.swift */; };
+		9CEF979E427FE0532C05C66F /* DataManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB71F811C2F6913015382550 /* DataManagementView.swift */; };
+		9D8AECD9FA84CCBDCC98F32B /* SQLite in Frameworks */ = {isa = PBXBuildFile; productRef = E5D867CBD727CC8112547DE6 /* SQLite */; };
+		A879089AD367041487331EAE /* Word.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF2BE8E324AF96C7892621D /* Word.swift */; };
+		BB877104EEA01EF95FD90EC1 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDFF4F40792DF554E1CA2C90 /* MainView.swift */; };
+		C20AB5544F6F85E65333C1F3 /* check_missing_files.py in Resources */ = {isa = PBXBuildFile; fileRef = 7FF2CDD09973C6112BDAD06C /* check_missing_files.py */; };
+		C324820805371C527AA46AE0 /* LearningQueueService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204FF8862CEF17B2AF72A280 /* LearningQueueService.swift */; };
+		CBBE56C99E7D90A8AEBC940D /* MasteredWordManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FCFD136D5BE64B78228B95C /* MasteredWordManagementView.swift */; };
+		CDC2C41A2993C96AF7944849 /* AnyCodable.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3D7BCA3044985476FF04BE6 /* AnyCodable.swift */; };
+		D3E6D3DAD462FABA58F7FDD6 /* WordCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD692EC3FCAF48EF025277D9 /* WordCardView.swift */; };
+		D4772173EA2DF0E0034CA038 /* WordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016DBB536143546FFAC28F03 /* WordDetailView.swift */; };
+		D4FF9F10A36CA2C803A6A051 /* UserFeedbackHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED117CF94B0D3B3D7B856B13 /* UserFeedbackHistoryView.swift */; };
+		D57819CF5C961E4CCB1CDBF9 /* SM2Algorithm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A7539FFEE45C5B7589619D /* SM2Algorithm.swift */; };
+		D92A977D7F692A235AC71AE4 /* NavigationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C15DD0C6D74AB77E4E8F8167 /* NavigationCoordinator.swift */; };
+		DBB0D97B83027D43AA2A80ED /* test_words.json in Resources */ = {isa = PBXBuildFile; fileRef = 0322F141CA36EBBF509CA2EE /* test_words.json */; };
+		EC2F7968A395124EA6633E35 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9931419DB94721DE5AFB0231 /* Deck.swift */; };
+		EF6551CCB969871E6D35934A /* DatabaseImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 054C87841ADFB9F6BEF3BE33 /* DatabaseImportService.swift */; };
+		F41855B7396C08DFEC221578 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204837E7501D0B6A26B0CB38 /* ImportView.swift */; };
+		F9DD92AF2A61AADCF69D26B8 /* DeckDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 815172970622277E2BDB2D0D /* DeckDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00D5A802F07D994B284D3AB4 /* WordApp.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = WordApp.xcodeproj; sourceTree = "<group>"; };
+		016DBB536143546FFAC28F03 /* WordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordDetailView.swift; sourceTree = "<group>"; };
+		01A7539FFEE45C5B7589619D /* SM2Algorithm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SM2Algorithm.swift; sourceTree = "<group>"; };
+		0322F141CA36EBBF509CA2EE /* test_words.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = test_words.json; sourceTree = "<group>"; };
+		054C87841ADFB9F6BEF3BE33 /* DatabaseImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseImportService.swift; sourceTree = "<group>"; };
+		106AEC15130B8AD50B332568 /* UserFeedbackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserFeedbackService.swift; sourceTree = "<group>"; };
+		172F3D2416417E9710F506C9 /* LearningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningView.swift; sourceTree = "<group>"; };
+		204837E7501D0B6A26B0CB38 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
+		204FF8862CEF17B2AF72A280 /* LearningQueueService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningQueueService.swift; sourceTree = "<group>"; };
+		291AFECB067A965289225D39 /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = project.yml; sourceTree = "<group>"; };
+		2A008DF3491A8E66A2021752 /* WordAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordAppApp.swift; sourceTree = "<group>"; };
+		2F237F47022EFE2B2EAFF4CB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		40E16BCBCAEF483E5E7A0071 /* BaseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewModel.swift; sourceTree = "<group>"; };
+		42A5005F6B04491030455CDC /* BatchMarkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatchMarkView.swift; sourceTree = "<group>"; };
+		4DCA2A142217E4DEA83C11BB /* TagTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagTypes.swift; sourceTree = "<group>"; };
+		4F37164EB9F98713EF4F9288 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5493755060018040785FBE61 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		6BE9DC59BC403F0547E2DC5A /* WordRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordRepository.swift; sourceTree = "<group>"; };
+		6C27836A76B4CC98C102A9E5 /* LearningQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningQueue.swift; sourceTree = "<group>"; };
+		7008510F2EFAAB7B001ECEE7 /* ImmersiveWordCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImmersiveWordCard.swift; sourceTree = "<group>"; };
+		703AF6192EFAD0D000A2B1E1 /* WordListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordListViewModel.swift; sourceTree = "<group>"; };
+		703AF61B2EFAD58F00A2B1E1 /* ModernButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModernButtonStyle.swift; sourceTree = "<group>"; };
+		703AF61D2EFAE35500A2B1E1 /* SortPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SortPickerView.swift; sourceTree = "<group>"; };
+		70E9C51B2EFA5A9D00281C0E /* CheckInRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInRecord.swift; sourceTree = "<group>"; };
+		70E9C51C2EFA5A9D00281C0E /* DailyLearningRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyLearningRecord.swift; sourceTree = "<group>"; };
+		70E9C51D2EFA5A9D00281C0E /* LearningStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningStatistics.swift; sourceTree = "<group>"; };
+		70E9C51E2EFA5A9D00281C0E /* LearningTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningTask.swift; sourceTree = "<group>"; };
+		70E9C51F2EFA5A9D00281C0E /* ReminderSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderSettings.swift; sourceTree = "<group>"; };
+		70E9C5202EFA5A9D00281C0E /* ReviewPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPlan.swift; sourceTree = "<group>"; };
+		70E9C5212EFA5A9D00281C0E /* ReviewRound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewRound.swift; sourceTree = "<group>"; };
+		70E9C5222EFA5A9D00281C0E /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		70E9C5232EFA5A9D00281C0E /* WordLearningRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordLearningRecord.swift; sourceTree = "<group>"; };
+		70E9C52D2EFA5AA600281C0E /* CheckInService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInService.swift; sourceTree = "<group>"; };
+		70E9C52E2EFA5AA600281C0E /* DailyLearningRecordService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyLearningRecordService.swift; sourceTree = "<group>"; };
+		70E9C52F2EFA5AA600281C0E /* EnhancedWordSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnhancedWordSearchService.swift; sourceTree = "<group>"; };
+		70E9C5302EFA5AA600281C0E /* LearningCalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningCalendarService.swift; sourceTree = "<group>"; };
+		70E9C5312EFA5AA600281C0E /* LearningStatisticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningStatisticsService.swift; sourceTree = "<group>"; };
+		70E9C5322EFA5AA600281C0E /* LearningTaskService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningTaskService.swift; sourceTree = "<group>"; };
+		70E9C5332EFA5AA600281C0E /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		70E9C5342EFA5AA600281C0E /* ReviewPlanService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPlanService.swift; sourceTree = "<group>"; };
+		70E9C5352EFA5AA600281C0E /* ReviewRoundService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewRoundService.swift; sourceTree = "<group>"; };
+		70E9C5362EFA5AA600281C0E /* UserProfileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileService.swift; sourceTree = "<group>"; };
+		70E9C5372EFA5AA600281C0E /* WordImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordImportService.swift; sourceTree = "<group>"; };
+		70E9C5382EFA5AA600281C0E /* WordLearningRecordService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordLearningRecordService.swift; sourceTree = "<group>"; };
+		70E9C5452EFA5AB200281C0E /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		70E9C5462EFA5AB200281C0E /* DeckSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckSelectionView.swift; sourceTree = "<group>"; };
+		70E9C5472EFA5AB200281C0E /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
+		70E9C5482EFA5AB200281C0E /* LinearProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinearProgressView.swift; sourceTree = "<group>"; };
+		70E9C5492EFA5AB200281C0E /* TagFilterPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagFilterPanel.swift; sourceTree = "<group>"; };
+		70E9C54A2EFA5AB200281C0E /* TagFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagFilterView.swift; sourceTree = "<group>"; };
+		70E9C54B2EFA5AB200281C0E /* WordListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordListView.swift; sourceTree = "<group>"; };
+		70E9C54E2EFA5AB200281C0E /* LearningReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningReviewView.swift; sourceTree = "<group>"; };
+		70E9C54F2EFA5AB200281C0E /* LearningTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningTaskView.swift; sourceTree = "<group>"; };
+		70E9C5502EFA5AB200281C0E /* MyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyView.swift; sourceTree = "<group>"; };
+		70E9C5512EFA5AB200281C0E /* ReminderSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderSettingsView.swift; sourceTree = "<group>"; };
+		70E9C5522EFA5AB200281C0E /* ReviewPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPlanView.swift; sourceTree = "<group>"; };
+		70E9C5532EFA5AB200281C0E /* ReviewRoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewRoundView.swift; sourceTree = "<group>"; };
+		70E9C5542EFA5AB200281C0E /* UserProfileEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileEditView.swift; sourceTree = "<group>"; };
+		70E9C5652EFA6B9300281C0E /* MasteryFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasteryFilter.swift; sourceTree = "<group>"; };
+		70E9C5672EFA7B5C00281C0E /* GlassCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCardView.swift; sourceTree = "<group>"; };
+		70E9C5682EFA7B5C00281C0E /* HoverEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoverEffect.swift; sourceTree = "<group>"; };
+		70E9C5692EFA7B5C00281C0E /* MenuGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuGrid.swift; sourceTree = "<group>"; };
+		70E9C56A2EFA7B5C00281C0E /* StatisticsGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsGrid.swift; sourceTree = "<group>"; };
+		70E9C56B2EFA7B5C00281C0E /* UserProfileHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileHeader.swift; sourceTree = "<group>"; };
+		70E9C5712EFA803300281C0E /* StudyCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyCalendarView.swift; sourceTree = "<group>"; };
+		70E9C5732EFA812600281C0E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		70E9C5752EFA83BC00281C0E /* GlassDropdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassDropdown.swift; sourceTree = "<group>"; };
+		70E9C5762EFA83BC00281C0E /* ModernButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModernButtonStyle.swift; sourceTree = "<group>"; };
+		70E9C5792EFA851F00281C0E /* GlassTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassTextField.swift; sourceTree = "<group>"; };
+		70E9C57A2EFA851F00281C0E /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
+		70E9C57D2EFA87F400281C0E /* CelebrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelebrationView.swift; sourceTree = "<group>"; };
+		70E9C57E2EFA87F400281C0E /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		70E9C57F2EFA87F400281C0E /* SkeletonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkeletonView.swift; sourceTree = "<group>"; };
+		70E9C5832EFA8A6900281C0E /* KeyboardShortcutHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardShortcutHandler.swift; sourceTree = "<group>"; };
+		70E9C5842EFA8A6900281C0E /* StudyActivityChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyActivityChart.swift; sourceTree = "<group>"; };
+		70E9C5882EFA908100281C0E /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		70E9C58A2EFA92A500281C0E /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		70E9C58B2EFA92A500281C0E /* KeyboardFocusRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardFocusRing.swift; sourceTree = "<group>"; };
+		70E9C58C2EFA92A500281C0E /* WordCardContextMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordCardContextMenu.swift; sourceTree = "<group>"; };
+		70E9C5902EFA97F500281C0E /* MenuBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarViewModel.swift; sourceTree = "<group>"; };
+		70E9C5922EFAA5D900281C0E /* WordbookCarousel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordbookCarousel.swift; sourceTree = "<group>"; };
+		70E9C5942EFAA5E400281C0E /* TaskManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskManagementView.swift; sourceTree = "<group>"; };
+		70E9C5952EFAA5E400281C0E /* WordbookPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordbookPickerView.swift; sourceTree = "<group>"; };
+		70E9C5982EFAA74C00281C0E /* StudyDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyDashboardView.swift; sourceTree = "<group>"; };
+		70E9C59A2EFAA75300281C0E /* StudyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyViewModel.swift; sourceTree = "<group>"; };
+		75C1A631AB59014DAFF777AC /* CreateDeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateDeckView.swift; sourceTree = "<group>"; };
+		7A2B53851DE2663912D867C1 /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseService.swift; sourceTree = "<group>"; };
+		7FCFD136D5BE64B78228B95C /* MasteredWordManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasteredWordManagementView.swift; sourceTree = "<group>"; };
+		7FF2CDD09973C6112BDAD06C /* check_missing_files.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = check_missing_files.py; sourceTree = "<group>"; };
+		8047FB6E6819CAE7CD1795DF /* LeitnerAlgorithm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeitnerAlgorithm.swift; sourceTree = "<group>"; };
+		815172970622277E2BDB2D0D /* DeckDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckDetailView.swift; sourceTree = "<group>"; };
+		87C58FD2DE60E51F62CF0B4B /* DeckManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckManagementView.swift; sourceTree = "<group>"; };
+		88B6C91F61F4BF2B9DF75AA1 /* JSONImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONImportService.swift; sourceTree = "<group>"; };
+		8B52DA8651CCBCCB36994CDF /* UserFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserFeedback.swift; sourceTree = "<group>"; };
+		9931419DB94721DE5AFB0231 /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		A6D6732F301D5B5011483819 /* LearningPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningPlan.swift; sourceTree = "<group>"; };
+		AA66B98AB4CA781FC22CD25C /* Tag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tag.swift; sourceTree = "<group>"; };
+		AAB33310A849BE2B8B83E7F3 /* DifficultWordDeckService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DifficultWordDeckService.swift; sourceTree = "<group>"; };
+		AD692EC3FCAF48EF025277D9 /* WordCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordCardView.swift; sourceTree = "<group>"; };
+		AFBE1592AC1381EE753E5DDF /* LearningPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningPlanView.swift; sourceTree = "<group>"; };
+		B37569ABDA3CBB1DD11401A5 /* DifficultWordLearningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DifficultWordLearningView.swift; sourceTree = "<group>"; };
+		BA89A148DC9D005F5C29518B /* DifficultWordDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DifficultWordDetector.swift; sourceTree = "<group>"; };
+		BFF2BE8E324AF96C7892621D /* Word.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Word.swift; sourceTree = "<group>"; };
+		C15DD0C6D74AB77E4E8F8167 /* NavigationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationCoordinator.swift; sourceTree = "<group>"; };
+		C4BC0732628707AE98B15696 /* WordApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WordApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C8A80C154065942BBB87EF19 /* DeckService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckService.swift; sourceTree = "<group>"; };
+		DA4AF7ED00DC8700E6ECB544 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		DDFF4F40792DF554E1CA2C90 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		DF936C0C63D4C64BF0625789 /* ReviewScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewScheduler.swift; sourceTree = "<group>"; };
+		E3D7BCA3044985476FF04BE6 /* AnyCodable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnyCodable.swift; sourceTree = "<group>"; };
+		ED117CF94B0D3B3D7B856B13 /* UserFeedbackHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserFeedbackHistoryView.swift; sourceTree = "<group>"; };
+		FB71F811C2F6913015382550 /* DataManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManagementView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		624FCBEB4BBB12E6E634FD88 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9D8AECD9FA84CCBDCC98F32B /* SQLite in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C349598CA9A11963E87A7B4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				70E9C52D2EFA5AA600281C0E /* CheckInService.swift */,
+				70E9C52E2EFA5AA600281C0E /* DailyLearningRecordService.swift */,
+				70E9C52F2EFA5AA600281C0E /* EnhancedWordSearchService.swift */,
+				70E9C5302EFA5AA600281C0E /* LearningCalendarService.swift */,
+				70E9C5312EFA5AA600281C0E /* LearningStatisticsService.swift */,
+				70E9C5322EFA5AA600281C0E /* LearningTaskService.swift */,
+				70E9C5332EFA5AA600281C0E /* ReminderService.swift */,
+				70E9C5342EFA5AA600281C0E /* ReviewPlanService.swift */,
+				70E9C5352EFA5AA600281C0E /* ReviewRoundService.swift */,
+				70E9C5362EFA5AA600281C0E /* UserProfileService.swift */,
+				70E9C5372EFA5AA600281C0E /* WordImportService.swift */,
+				70E9C5382EFA5AA600281C0E /* WordLearningRecordService.swift */,
+				054C87841ADFB9F6BEF3BE33 /* DatabaseImportService.swift */,
+				7A2B53851DE2663912D867C1 /* DatabaseService.swift */,
+				C8A80C154065942BBB87EF19 /* DeckService.swift */,
+				AAB33310A849BE2B8B83E7F3 /* DifficultWordDeckService.swift */,
+				BA89A148DC9D005F5C29518B /* DifficultWordDetector.swift */,
+				88B6C91F61F4BF2B9DF75AA1 /* JSONImportService.swift */,
+				204FF8862CEF17B2AF72A280 /* LearningQueueService.swift */,
+				8047FB6E6819CAE7CD1795DF /* LeitnerAlgorithm.swift */,
+				C15DD0C6D74AB77E4E8F8167 /* NavigationCoordinator.swift */,
+				DF936C0C63D4C64BF0625789 /* ReviewScheduler.swift */,
+				01A7539FFEE45C5B7589619D /* SM2Algorithm.swift */,
+				DA4AF7ED00DC8700E6ECB544 /* Theme.swift */,
+				106AEC15130B8AD50B332568 /* UserFeedbackService.swift */,
+				6BE9DC59BC403F0547E2DC5A /* WordRepository.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1D17057A000215AA764AC190 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				70E9C5652EFA6B9300281C0E /* MasteryFilter.swift */,
+				70E9C51B2EFA5A9D00281C0E /* CheckInRecord.swift */,
+				70E9C51C2EFA5A9D00281C0E /* DailyLearningRecord.swift */,
+				70E9C51D2EFA5A9D00281C0E /* LearningStatistics.swift */,
+				70E9C51E2EFA5A9D00281C0E /* LearningTask.swift */,
+				70E9C51F2EFA5A9D00281C0E /* ReminderSettings.swift */,
+				70E9C5202EFA5A9D00281C0E /* ReviewPlan.swift */,
+				70E9C5212EFA5A9D00281C0E /* ReviewRound.swift */,
+				70E9C5222EFA5A9D00281C0E /* UserProfile.swift */,
+				70E9C5232EFA5A9D00281C0E /* WordLearningRecord.swift */,
+				E3D7BCA3044985476FF04BE6 /* AnyCodable.swift */,
+				9931419DB94721DE5AFB0231 /* Deck.swift */,
+				A6D6732F301D5B5011483819 /* LearningPlan.swift */,
+				6C27836A76B4CC98C102A9E5 /* LearningQueue.swift */,
+				AA66B98AB4CA781FC22CD25C /* Tag.swift */,
+				4DCA2A142217E4DEA83C11BB /* TagTypes.swift */,
+				8B52DA8651CCBCCB36994CDF /* UserFeedback.swift */,
+				BFF2BE8E324AF96C7892621D /* Word.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		222C1355CBDD0A2E580A7ADB /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				0322F141CA36EBBF509CA2EE /* test_words.json */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		70E9C5182EFA39CF00281C0E /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = "<group>";
+		};
+		70E9C54C2EFA5AB200281C0E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				703AF61D2EFAE35500A2B1E1 /* SortPickerView.swift */,
+				70E9C5452EFA5AB200281C0E /* CardView.swift */,
+				70E9C57D2EFA87F400281C0E /* CelebrationView.swift */,
+				70E9C57E2EFA87F400281C0E /* ConfettiView.swift */,
+				70E9C5462EFA5AB200281C0E /* DeckSelectionView.swift */,
+				70E9C58A2EFA92A500281C0E /* EmptyStateView.swift */,
+				70E9C5472EFA5AB200281C0E /* ErrorView.swift */,
+				70E9C5672EFA7B5C00281C0E /* GlassCardView.swift */,
+				70E9C5752EFA83BC00281C0E /* GlassDropdown.swift */,
+				70E9C5792EFA851F00281C0E /* GlassTextField.swift */,
+				70E9C5682EFA7B5C00281C0E /* HoverEffect.swift */,
+				7008510F2EFAAB7B001ECEE7 /* ImmersiveWordCard.swift */,
+				70E9C58B2EFA92A500281C0E /* KeyboardFocusRing.swift */,
+				70E9C5832EFA8A6900281C0E /* KeyboardShortcutHandler.swift */,
+				70E9C5482EFA5AB200281C0E /* LinearProgressView.swift */,
+				70E9C5882EFA908100281C0E /* MenuBarView.swift */,
+				70E9C5692EFA7B5C00281C0E /* MenuGrid.swift */,
+				703AF61B2EFAD58F00A2B1E1 /* ModernButtonStyle.swift */,
+				70E9C5762EFA83BC00281C0E /* ModernButtonStyle.swift */,
+				70E9C57F2EFA87F400281C0E /* SkeletonView.swift */,
+				70E9C56A2EFA7B5C00281C0E /* StatisticsGrid.swift */,
+				70E9C5842EFA8A6900281C0E /* StudyActivityChart.swift */,
+				70E9C5492EFA5AB200281C0E /* TagFilterPanel.swift */,
+				70E9C54A2EFA5AB200281C0E /* TagFilterView.swift */,
+				70E9C57A2EFA851F00281C0E /* ToastView.swift */,
+				70E9C56B2EFA7B5C00281C0E /* UserProfileHeader.swift */,
+				70E9C5922EFAA5D900281C0E /* WordbookCarousel.swift */,
+				70E9C58C2EFA92A500281C0E /* WordCardContextMenu.swift */,
+				70E9C54B2EFA5AB200281C0E /* WordListView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		7D1F9BA9C5A69AD3FC2021E6 = {
+			isa = PBXGroup;
+			children = (
+				222C1355CBDD0A2E580A7ADB /* Data */,
+				1D17057A000215AA764AC190 /* Models */,
+				0C349598CA9A11963E87A7B4 /* Services */,
+				EFEB03E16771C0262E057744 /* ViewModels */,
+				F69E8B7F1A9D797D81306162 /* Views */,
+				BCE7DDB859D96CA71786D925 /* WordApp */,
+				AC24580700764B40D53B8238 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AC24580700764B40D53B8238 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C4BC0732628707AE98B15696 /* WordApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BCE7DDB859D96CA71786D925 /* WordApp */ = {
+			isa = PBXGroup;
+			children = (
+				7FF2CDD09973C6112BDAD06C /* check_missing_files.py */,
+				2F237F47022EFE2B2EAFF4CB /* ContentView.swift */,
+				4F37164EB9F98713EF4F9288 /* Info.plist */,
+				291AFECB067A965289225D39 /* project.yml */,
+				00D5A802F07D994B284D3AB4 /* WordApp.xcodeproj */,
+				2A008DF3491A8E66A2021752 /* WordAppApp.swift */,
+			);
+			name = WordApp;
+			path = .;
+			sourceTree = "<group>";
+		};
+		EFEB03E16771C0262E057744 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				703AF6192EFAD0D000A2B1E1 /* WordListViewModel.swift */,
+				70E9C59A2EFAA75300281C0E /* StudyViewModel.swift */,
+				70E9C5902EFA97F500281C0E /* MenuBarViewModel.swift */,
+				40E16BCBCAEF483E5E7A0071 /* BaseViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F69E8B7F1A9D797D81306162 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42A5005F6B04491030455CDC /* BatchMarkView.swift */,
+				75C1A631AB59014DAFF777AC /* CreateDeckView.swift */,
+				FB71F811C2F6913015382550 /* DataManagementView.swift */,
+				815172970622277E2BDB2D0D /* DeckDetailView.swift */,
+				87C58FD2DE60E51F62CF0B4B /* DeckManagementView.swift */,
+				B37569ABDA3CBB1DD11401A5 /* DifficultWordLearningView.swift */,
+				5493755060018040785FBE61 /* HelpView.swift */,
+				204837E7501D0B6A26B0CB38 /* ImportView.swift */,
+				AFBE1592AC1381EE753E5DDF /* LearningPlanView.swift */,
+				70E9C54E2EFA5AB200281C0E /* LearningReviewView.swift */,
+				70E9C54F2EFA5AB200281C0E /* LearningTaskView.swift */,
+				172F3D2416417E9710F506C9 /* LearningView.swift */,
+				DDFF4F40792DF554E1CA2C90 /* MainView.swift */,
+				7FCFD136D5BE64B78228B95C /* MasteredWordManagementView.swift */,
+				70E9C5502EFA5AB200281C0E /* MyView.swift */,
+				70E9C5512EFA5AB200281C0E /* ReminderSettingsView.swift */,
+				70E9C5522EFA5AB200281C0E /* ReviewPlanView.swift */,
+				70E9C5532EFA5AB200281C0E /* ReviewRoundView.swift */,
+				70E9C5732EFA812600281C0E /* SettingsView.swift */,
+				70E9C5712EFA803300281C0E /* StudyCalendarView.swift */,
+				70E9C5982EFAA74C00281C0E /* StudyDashboardView.swift */,
+				70E9C5942EFAA5E400281C0E /* TaskManagementView.swift */,
+				ED117CF94B0D3B3D7B856B13 /* UserFeedbackHistoryView.swift */,
+				70E9C5542EFA5AB200281C0E /* UserProfileEditView.swift */,
+				70E9C5952EFAA5E400281C0E /* WordbookPickerView.swift */,
+				AD692EC3FCAF48EF025277D9 /* WordCardView.swift */,
+				016DBB536143546FFAC28F03 /* WordDetailView.swift */,
+				70E9C54C2EFA5AB200281C0E /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD420E8EDB2F60D28ACF5B3E /* WordApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2191A389C7E635DFCA1A1B6 /* Build configuration list for PBXNativeTarget "WordApp" */;
+			buildPhases = (
+				D1E99970FB3A0A7DBCEDBE2B /* Sources */,
+				030B35DFCBB9DF60A14D357E /* Resources */,
+				624FCBEB4BBB12E6E634FD88 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WordApp;
+			packageProductDependencies = (
+				E5D867CBD727CC8112547DE6 /* SQLite */,
+			);
+			productName = WordApp;
+			productReference = C4BC0732628707AE98B15696 /* WordApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		095438072BE7D29CFFB51391 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 0A053FC8CD8579CAC2E71727 /* Build configuration list for PBXProject "WordApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7D1F9BA9C5A69AD3FC2021E6;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C0D15FFA71AEE866DA3D8ED9 /* XCRemoteSwiftPackageReference "SQLite" */,
+			);
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 70E9C5182EFA39CF00281C0E /* Products */;
+					ProjectRef = 00D5A802F07D994B284D3AB4 /* WordApp.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				BD420E8EDB2F60D28ACF5B3E /* WordApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		030B35DFCBB9DF60A14D357E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BBA333D0A8D78A9D197B5AE /* WordApp.xcodeproj in Resources */,
+				C20AB5544F6F85E65333C1F3 /* check_missing_files.py in Resources */,
+				36BD579CC205F28434A4D844 /* project.yml in Resources */,
+				DBB0D97B83027D43AA2A80ED /* test_words.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D1E99970FB3A0A7DBCEDBE2B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDC2C41A2993C96AF7944849 /* AnyCodable.swift in Sources */,
+				8FDF3C9CE30A5542CE607D97 /* BaseViewModel.swift in Sources */,
+				7B741B40E5DC2D8136462691 /* BatchMarkView.swift in Sources */,
+				70E9C5242EFA5A9D00281C0E /* LearningTask.swift in Sources */,
+				70E9C5992EFAA74C00281C0E /* StudyDashboardView.swift in Sources */,
+				70E9C5252EFA5A9D00281C0E /* ReviewPlan.swift in Sources */,
+				70E9C5392EFA5AA600281C0E /* ReminderService.swift in Sources */,
+				70E9C53A2EFA5AA600281C0E /* ReviewPlanService.swift in Sources */,
+				70E9C53B2EFA5AA600281C0E /* LearningTaskService.swift in Sources */,
+				70E9C56C2EFA7B5C00281C0E /* GlassCardView.swift in Sources */,
+				70E9C57B2EFA851F00281C0E /* GlassTextField.swift in Sources */,
+				70E9C57C2EFA851F00281C0E /* ToastView.swift in Sources */,
+				70E9C5722EFA803300281C0E /* StudyCalendarView.swift in Sources */,
+				70E9C56D2EFA7B5C00281C0E /* StatisticsGrid.swift in Sources */,
+				703AF61E2EFAE35500A2B1E1 /* SortPickerView.swift in Sources */,
+				70E9C56E2EFA7B5C00281C0E /* HoverEffect.swift in Sources */,
+				70E9C56F2EFA7B5C00281C0E /* MenuGrid.swift in Sources */,
+				70E9C5702EFA7B5C00281C0E /* UserProfileHeader.swift in Sources */,
+				70E9C53C2EFA5AA600281C0E /* UserProfileService.swift in Sources */,
+				70E9C53D2EFA5AA600281C0E /* WordImportService.swift in Sources */,
+				70E9C53E2EFA5AA600281C0E /* WordLearningRecordService.swift in Sources */,
+				70E9C53F2EFA5AA600281C0E /* EnhancedWordSearchService.swift in Sources */,
+				70E9C5402EFA5AA600281C0E /* CheckInService.swift in Sources */,
+				70E9C5412EFA5AA600281C0E /* LearningCalendarService.swift in Sources */,
+				70E9C5422EFA5AA600281C0E /* DailyLearningRecordService.swift in Sources */,
+				70E9C5432EFA5AA600281C0E /* LearningStatisticsService.swift in Sources */,
+				70E9C5442EFA5AA600281C0E /* ReviewRoundService.swift in Sources */,
+				70E9C5262EFA5A9D00281C0E /* DailyLearningRecord.swift in Sources */,
+				70E9C59B2EFAA75300281C0E /* StudyViewModel.swift in Sources */,
+				703AF61C2EFAD58F00A2B1E1 /* ModernButtonStyle.swift in Sources */,
+				70E9C5272EFA5A9D00281C0E /* ReviewRound.swift in Sources */,
+				70E9C5282EFA5A9D00281C0E /* UserProfile.swift in Sources */,
+				70E9C5662EFA6B9300281C0E /* MasteryFilter.swift in Sources */,
+				70E9C5292EFA5A9D00281C0E /* WordLearningRecord.swift in Sources */,
+				70E9C52A2EFA5A9D00281C0E /* ReminderSettings.swift in Sources */,
+				70E9C52B2EFA5A9D00281C0E /* CheckInRecord.swift in Sources */,
+				70E9C52C2EFA5A9D00281C0E /* LearningStatistics.swift in Sources */,
+				3769C208AE3DE97195DBB4D6 /* ContentView.swift in Sources */,
+				5E230895F89CDBE571D451AE /* CreateDeckView.swift in Sources */,
+				9CEF979E427FE0532C05C66F /* DataManagementView.swift in Sources */,
+				EF6551CCB969871E6D35934A /* DatabaseImportService.swift in Sources */,
+				257CC519898035E0665CA9A1 /* DatabaseService.swift in Sources */,
+				EC2F7968A395124EA6633E35 /* Deck.swift in Sources */,
+				F9DD92AF2A61AADCF69D26B8 /* DeckDetailView.swift in Sources */,
+				88CE92B3988027EB3CBEE0A5 /* DeckManagementView.swift in Sources */,
+				70E9C5552EFA5AB200281C0E /* MyView.swift in Sources */,
+				70E9C5562EFA5AB200281C0E /* ErrorView.swift in Sources */,
+				70E9C5582EFA5AB200281C0E /* WordListView.swift in Sources */,
+				70E9C5592EFA5AB200281C0E /* TagFilterPanel.swift in Sources */,
+				70E9C55A2EFA5AB200281C0E /* ReviewPlanView.swift in Sources */,
+				70E9C5912EFA97F500281C0E /* MenuBarViewModel.swift in Sources */,
+				70E9C55B2EFA5AB200281C0E /* LinearProgressView.swift in Sources */,
+				70E9C55C2EFA5AB200281C0E /* ReviewRoundView.swift in Sources */,
+				70E9C55D2EFA5AB200281C0E /* LearningTaskView.swift in Sources */,
+				703AF61A2EFAD0D000A2B1E1 /* WordListViewModel.swift in Sources */,
+				70E9C55E2EFA5AB200281C0E /* ReminderSettingsView.swift in Sources */,
+				70E9C55F2EFA5AB200281C0E /* TagFilterView.swift in Sources */,
+				70E9C5602EFA5AB200281C0E /* UserProfileEditView.swift in Sources */,
+				70E9C5892EFA908100281C0E /* MenuBarView.swift in Sources */,
+				70E9C5612EFA5AB200281C0E /* CardView.swift in Sources */,
+				70E9C5772EFA83BC00281C0E /* GlassDropdown.swift in Sources */,
+				70E9C58D2EFA92A500281C0E /* EmptyStateView.swift in Sources */,
+				70E9C58E2EFA92A500281C0E /* KeyboardFocusRing.swift in Sources */,
+				70E9C58F2EFA92A500281C0E /* WordCardContextMenu.swift in Sources */,
+				70E9C5782EFA83BC00281C0E /* ModernButtonStyle.swift in Sources */,
+				70E9C5622EFA5AB200281C0E /* DeckSelectionView.swift in Sources */,
+				70E9C5632EFA5AB200281C0E /* LearningReviewView.swift in Sources */,
+				4C5C8440DBABB9C160BCEB62 /* DeckService.swift in Sources */,
+				4E5585B5005637E57F27EDA5 /* DifficultWordDeckService.swift in Sources */,
+				4FCA73354232272E81519D10 /* DifficultWordDetector.swift in Sources */,
+				227F2D95A3B1C8F9EEC00D56 /* DifficultWordLearningView.swift in Sources */,
+				0BF94FF2DA4C3F7D55E9CD42 /* HelpView.swift in Sources */,
+				F41855B7396C08DFEC221578 /* ImportView.swift in Sources */,
+				912D1BE7777D8E8B5C1B9176 /* JSONImportService.swift in Sources */,
+				0B918ED0A5C84F99F0907B40 /* LearningPlan.swift in Sources */,
+				5D780CED0A8F37B50FFD2934 /* LearningPlanView.swift in Sources */,
+				54982AEDA57C54A7E00FE62A /* LearningQueue.swift in Sources */,
+				C324820805371C527AA46AE0 /* LearningQueueService.swift in Sources */,
+				700851102EFAAB7B001ECEE7 /* ImmersiveWordCard.swift in Sources */,
+				602E77A8A3162C57C7D6E588 /* LearningView.swift in Sources */,
+				3BDC9E03AE446E6FC9FDA3DE /* LeitnerAlgorithm.swift in Sources */,
+				70E9C5802EFA87F400281C0E /* SkeletonView.swift in Sources */,
+				70E9C5812EFA87F400281C0E /* CelebrationView.swift in Sources */,
+				70E9C5822EFA87F400281C0E /* ConfettiView.swift in Sources */,
+				BB877104EEA01EF95FD90EC1 /* MainView.swift in Sources */,
+				CBBE56C99E7D90A8AEBC940D /* MasteredWordManagementView.swift in Sources */,
+				D92A977D7F692A235AC71AE4 /* NavigationCoordinator.swift in Sources */,
+				0F484CF552607901159185E1 /* ReviewScheduler.swift in Sources */,
+				70E9C5932EFAA5D900281C0E /* WordbookCarousel.swift in Sources */,
+				70E9C5962EFAA5E400281C0E /* WordbookPickerView.swift in Sources */,
+				70E9C5972EFAA5E400281C0E /* TaskManagementView.swift in Sources */,
+				70E9C5742EFA812600281C0E /* SettingsView.swift in Sources */,
+				D57819CF5C961E4CCB1CDBF9 /* SM2Algorithm.swift in Sources */,
+				23EADC7A40FBB2BBDC1E2D9F /* Tag.swift in Sources */,
+				5C4A9802BA271F95F0E12066 /* TagTypes.swift in Sources */,
+				6C37E42E03D78D45998D9B8F /* Theme.swift in Sources */,
+				184FC7E122A7F18A94FCCCD7 /* UserFeedback.swift in Sources */,
+				D4FF9F10A36CA2C803A6A051 /* UserFeedbackHistoryView.swift in Sources */,
+				70E9C5852EFA8A6900281C0E /* KeyboardShortcutHandler.swift in Sources */,
+				70E9C5862EFA8A6900281C0E /* StudyActivityChart.swift in Sources */,
+				75DEEF69FED2C7AD20F27556 /* UserFeedbackService.swift in Sources */,
+				A879089AD367041487331EAE /* Word.swift in Sources */,
+				99FACE03A72600B597BC7E99 /* WordAppApp.swift in Sources */,
+				D3E6D3DAD462FABA58F7FDD6 /* WordCardView.swift in Sources */,
+				D4772173EA2DF0E0034CA038 /* WordDetailView.swift in Sources */,
+				7A2F4F1A99A73E6C072C9B91 /* WordRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		70379B6D42097DBD7B915005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mba.wordapp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		971B2A9757B7351C1BF13852 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A44FD417FE104AE84BF91A5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E74BADEDCD6F2F1982D387B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mba.wordapp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A053FC8CD8579CAC2E71727 /* Build configuration list for PBXProject "WordApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				971B2A9757B7351C1BF13852 /* Debug */,
+				A44FD417FE104AE84BF91A5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E2191A389C7E635DFCA1A1B6 /* Build configuration list for PBXNativeTarget "WordApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E74BADEDCD6F2F1982D387B3 /* Debug */,
+				70379B6D42097DBD7B915005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C0D15FFA71AEE866DA3D8ED9 /* XCRemoteSwiftPackageReference "SQLite" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stephencelis/SQLite.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.15.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E5D867CBD727CC8112547DE6 /* SQLite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C0D15FFA71AEE866DA3D8ED9 /* XCRemoteSwiftPackageReference "SQLite" */;
+			productName = SQLite;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 095438072BE7D29CFFB51391 /* Project object */;
+}

@@ -1,0 +1,436 @@
+---
+description: Swift App 架构设计和开发规范
+applyTo:
+  - "WordApp/**/*.swift"
+---
+
+# Swift App 架构设计
+
+## 架构概述
+
+WordApp 采用 **MVVM (Model-View-ViewModel)** 架构模式，结合服务层设计：
+
+```
+┌─────────────┐
+│    Views    │  SwiftUI 视图层
+│  (SwiftUI)  │
+└──────┬──────┘
+       │ @EnvironmentObject
+       ▼
+┌─────────────┐
+│ ViewModels  │  视图模型层（业务逻辑）
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│  Services   │  服务层（数据访问、业务服务）
+│ - Database  │
+│ - Import    │
+│ - Repository│
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│   Models    │  数据模型层
+│ - Word      │
+│ - Tag       │
+└─────────────┘
+```
+
+## 目录结构
+
+```
+WordApp/
+├── WordAppApp.swift          # App 入口，初始化
+├── ContentView.swift         # 根视图
+├── Models/                   # 数据模型
+│   ├── Word.swift            # 单词模型
+│   ├── Tag.swift             # 标签模型
+│   ├── TagTypes.swift        # 标签类型定义
+│   └── AnyCodable.swift      # 动态类型支持
+├── Views/                    # 视图组件
+│   ├── MainView.swift        # 主视图
+│   ├── WordCardView.swift    # 单词卡片视图
+│   ├── ImportView.swift      # 导入视图
+│   ├── WordDetailView.swift  # 单词详情视图
+│   └── Components/           # 可复用组件
+│       ├── CardView.swift
+│       ├── LinearProgressView.swift
+│       └── WordListView.swift
+├── ViewModels/               # 视图模型
+│   └── BaseViewModel.swift   # 基础视图模型
+├── Services/                 # 服务层
+│   ├── DatabaseService.swift      # 数据库服务
+│   ├── DatabaseImportService.swift # 数据库导入服务
+│   ├── JSONImportService.swift    # JSON 导入服务
+│   ├── WordRepository.swift       # 单词仓库接口
+│   ├── NavigationCoordinator.swift # 导航协调器
+│   ├── UserFeedbackService.swift  # 用户反馈服务
+│   └── Theme.swift                # 主题样式
+└── Tests/                    # 测试文件
+    ├── JSONImportServiceTests.swift
+    └── ComprehensiveImportTests.swift
+```
+
+## 核心组件
+
+### 1. Models（数据模型）
+
+#### Word 模型
+```swift
+public struct Word: Codable, Identifiable {
+    public var id: Int?
+    public let word: String
+    public let frequency: Int
+    public var tags: [String: [AnyCodable]]
+    public var pos: [String]?
+    public var meanings: [String]?
+    public var phonetic: String?
+    public var examples: [String]?
+    public var isMastered: Bool
+}
+```
+
+**要求**:
+- 完全兼容 JSON 格式规范（参考 `docs/data_format_specification.md`）
+- 实现 `Codable` 协议支持 JSON 序列化/反序列化
+- 实现 `Identifiable` 协议支持 SwiftUI 列表
+
+#### Tag 模型
+```swift
+public struct Tag: Codable, Identifiable {
+    public var id: Int?
+    public let name: String
+    public let type: String
+    public let description: String?
+}
+```
+
+### 2. Services（服务层）
+
+#### DatabaseService
+负责数据库连接和基本操作：
+
+```swift
+public class DatabaseService {
+    public static let shared = DatabaseService()
+    private var db: Connection?
+    
+    func initialize() throws {
+        // 初始化数据库连接
+        // 创建表结构
+    }
+    
+    func getConnection() throws -> Connection {
+        // 返回数据库连接
+    }
+}
+```
+
+#### JSONImportService
+负责 JSON 文件解析和验证：
+
+```swift
+public class JSONImportService {
+    public static let shared = JSONImportService()
+    
+    func parseJSON(from url: URL) throws -> WordImportData {
+        // 解析 JSON 文件
+        // 验证数据格式
+        // 返回 WordImportData
+    }
+    
+    func validate(data: WordImportData) throws {
+        // 验证数据完整性
+        // 检查必需字段
+        // 验证标签格式
+    }
+}
+```
+
+#### DatabaseImportService
+负责将解析后的数据导入数据库：
+
+```swift
+public class DatabaseImportService {
+    func importWords(
+        _ words: [Word],
+        progressCallback: @escaping (Double, String) -> Void
+    ) throws {
+        // 批量导入单词
+        // 导入标签
+        // 更新进度
+    }
+}
+```
+
+#### WordRepository
+单词数据访问接口：
+
+```swift
+public protocol WordRepository: ObservableObject {
+    func fetchWords() async throws -> [Word]
+    func fetchWord(by id: Int) async throws -> Word?
+    func updateWord(_ word: Word) async throws
+    func markAsMastered(_ word: Word) async throws
+}
+```
+
+### 3. Views（视图层）
+
+#### MainView
+主视图，包含导航和主要功能入口：
+
+```swift
+struct MainView: View {
+    @EnvironmentObject var navigationCoordinator: NavigationCoordinator
+    @EnvironmentObject var repository: WordRepository
+    
+    var body: some View {
+        NavigationView {
+            // 侧边栏
+            // 主内容区
+        }
+    }
+}
+```
+
+#### WordCardView
+单词卡片视图，用于学习和复习：
+
+```swift
+struct WordCardView: View {
+    @StateObject private var viewModel: WordCardViewModel
+    @State private var showAnswer = false
+    
+    var body: some View {
+        // 卡片内容
+        // 翻转动画
+        // 操作按钮
+    }
+}
+```
+
+**要求**:
+- 支持卡片翻转显示答案
+- 支持键盘快捷键（空格翻转，方向键切换）
+- 支持 macOS 14.0+ 原生 API（如 `onKeyPress`）
+
+#### ImportView
+导入视图，用于导入 JSON 文件：
+
+```swift
+struct ImportView: View {
+    @StateObject private var viewModel: ImportViewModel
+    @State private var isImporting = false
+    @State private var importProgress: Double = 0
+    
+    var body: some View {
+        // 文件选择
+        // 进度显示
+        // 错误提示
+    }
+}
+```
+
+### 4. ViewModels（视图模型）
+
+负责业务逻辑和状态管理：
+
+```swift
+@MainActor
+class WordCardViewModel: ObservableObject {
+    @Published var currentWord: Word?
+    @Published var words: [Word] = []
+    @Published var isLoading = false
+    
+    private let repository: WordRepository
+    
+    func loadWords() async {
+        // 加载单词列表
+    }
+    
+    func nextWord() {
+        // 切换到下一个单词
+    }
+    
+    func markAsMastered() {
+        // 标记为已掌握
+    }
+}
+```
+
+## 数据流
+
+### 导入流程
+
+```
+用户选择文件
+    ↓
+ImportView 调用 JSONImportService.parseJSON()
+    ↓
+JSONImportService 验证数据
+    ↓
+DatabaseImportService 导入数据
+    ↓
+更新 WordRepository
+    ↓
+刷新视图
+```
+
+### 学习流程
+
+```
+WordCardView 显示单词
+    ↓
+用户操作（翻转、标记掌握等）
+    ↓
+ViewModel 处理业务逻辑
+    ↓
+调用 WordRepository 更新数据
+    ↓
+更新视图状态
+```
+
+## 数据库设计
+
+### 表结构
+
+#### words 表
+```sql
+CREATE TABLE words (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    word TEXT NOT NULL UNIQUE,
+    frequency INTEGER NOT NULL,
+    pos TEXT,
+    meanings TEXT,
+    phonetic TEXT,
+    examples TEXT,
+    is_mastered INTEGER DEFAULT 0,
+    created_at TEXT,
+    updated_at TEXT
+);
+```
+
+#### tags 表
+```sql
+CREATE TABLE tags (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL UNIQUE,
+    type TEXT NOT NULL,
+    description TEXT
+);
+```
+
+#### word_tags 表（多对多关系）
+```sql
+CREATE TABLE word_tags (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    word_id INTEGER NOT NULL,
+    tag_id INTEGER NOT NULL,
+    value TEXT,
+    FOREIGN KEY (word_id) REFERENCES words(id),
+    FOREIGN KEY (tag_id) REFERENCES tags(id)
+);
+```
+
+## 错误处理
+
+### 错误类型定义
+
+```swift
+public enum ImportError: LocalizedError {
+    case fileNotFound(String)
+    case jsonParseFailed(String)
+    case validationFailed([ValidationError])
+    case databaseError(String)
+    
+    public var errorDescription: String? {
+        // 实现错误描述
+    }
+}
+```
+
+### 错误处理模式
+
+```swift
+// 使用 Result 类型
+func importData() -> Result<[Word], ImportError> {
+    // 实现
+}
+
+// 使用 async throws
+func importData() async throws -> [Word] {
+    // 实现
+}
+```
+
+## 主题和样式
+
+使用 `Theme` 结构统一管理样式：
+
+```swift
+enum Theme {
+    enum Colors {
+        static let primary = Color.blue
+        static let secondary = Color.gray
+        static let error = Color.red
+    }
+    
+    enum Fonts {
+        static let title = Font.title
+        static let body = Font.body
+    }
+    
+    enum Layout {
+        enum Spacing {
+            static let small: CGFloat = 8
+            static let medium: CGFloat = 16
+            static let large: CGFloat = 24
+        }
+    }
+}
+```
+
+## 测试策略
+
+### 单元测试
+- 测试 JSON 解析和验证
+- 测试数据库操作
+- 测试业务逻辑
+
+### 集成测试
+- 测试完整导入流程
+- 测试数据一致性
+
+### UI 测试
+- 测试用户交互流程
+- 测试错误处理
+
+## 性能优化
+
+1. **批量操作**: 数据库批量插入/更新
+2. **异步处理**: 耗时操作使用异步方法
+3. **懒加载**: 列表视图使用懒加载
+4. **缓存**: 缓存频繁访问的数据
+
+## macOS 14.0+ 要求
+
+✅ **重要**: 所有代码必须兼容 macOS 14.0+！
+
+可以使用 macOS 14.0+ 的原生 API：
+- `onKeyPress` - 键盘事件处理
+- `onChange(of:initial:_:)` - 带初始值的变更监听
+- 其他 macOS 14.0+ 的新特性
+
+无需维护 macOS 13.0 的兼容性代码。
+
+## 最佳实践
+
+1. **单一职责**: 每个类/结构体只负责一个功能
+2. **依赖注入**: 通过构造函数注入依赖
+3. **协议导向**: 使用协议定义接口
+4. **错误处理**: 完善的错误处理和用户提示
+5. **代码复用**: 提取可复用组件
+6. **文档注释**: 所有公共 API 添加文档注释
+

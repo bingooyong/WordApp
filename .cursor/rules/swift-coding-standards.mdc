@@ -1,0 +1,347 @@
+---
+description: Swift 编码规范和代码风格指南
+applyTo:
+  - "**/*.swift"
+---
+
+# Swift 编码规范
+
+## 文件组织
+
+### 文件结构
+- 每个文件对应一个主要类型（类、结构体、枚举）
+- 文件名使用大驼峰命名（PascalCase），如 `WordCardView.swift`
+- 相关类型可以放在同一个文件中（如协议和其实现）
+
+### 导入顺序
+```swift
+// 1. 系统框架
+import Foundation
+import SwiftUI
+
+// 2. 第三方库
+import SQLite
+
+// 3. 本地模块（通常不需要，因为都在同一个模块中）
+```
+
+## 命名规范
+
+### 类型命名
+- **类/结构体/枚举**: 大驼峰（PascalCase），如 `WordRepository`, `ImportError`
+- **协议**: 大驼峰，通常以 `-able` 或 `-ing` 结尾，如 `Codable`, `Importing`
+
+### 变量和函数命名
+- **变量/属性**: 小驼峰（camelCase），如 `wordCount`, `isMastered`
+- **函数/方法**: 小驼峰，动词开头，如 `fetchWords()`, `importJSON()`
+- **常量**: 小驼峰，但如果是全局常量可以使用大驼峰，如 `Theme.Layout.Spacing.medium`
+
+### 私有成员
+- **私有属性/方法**: 单下划线前缀，如 `_internalMethod()`, `_cache`
+- 或者使用 `private` 关键字，无需下划线
+
+## 类型定义
+
+### 结构体优先
+优先使用 `struct` 而非 `class`，除非需要引用语义：
+
+```swift
+// ✅ 推荐：使用 struct
+public struct Word: Codable, Identifiable {
+    public let word: String
+    public let frequency: Int
+}
+
+// ❌ 避免：除非确实需要引用语义
+public class Word: ObservableObject {
+    // ...
+}
+```
+
+### 协议遵循
+将协议遵循放在类型定义行：
+
+```swift
+// ✅ 推荐
+public struct Word: Codable, Equatable, Identifiable {
+    // ...
+}
+
+// ❌ 避免
+public struct Word {
+    // ...
+}
+extension Word: Codable, Equatable {
+    // ...
+}
+```
+
+## 文档注释
+
+使用 Swift 文档注释格式：
+
+```swift
+/// 单词结构体
+/// 表示一个单词及其相关信息，包括词性、释义、音标、例句和标签
+/// 完全兼容 Task 1.1 定义的 JSON 格式规范
+public struct Word: Codable, Identifiable {
+    /// 单词本身（小写）
+    /// 对应 JSON 格式规范中的 word 字段（必需）
+    public let word: String
+    
+    /// 单词出现频率（总次数）
+    /// 对应 JSON 格式规范中的 frequency 字段（必需）
+    public let frequency: Int
+    
+    /// 创建单词实例
+    /// - Parameters:
+    ///   - word: 单词本身
+    ///   - frequency: 出现频率
+    /// - Returns: 单词实例
+    public init(word: String, frequency: Int) {
+        self.word = word
+        self.frequency = frequency
+    }
+}
+```
+
+## 错误处理
+
+### 自定义错误类型
+使用枚举定义错误类型，遵循 `Error` 协议：
+
+```swift
+/// 导入错误类型
+public enum ImportError: LocalizedError {
+    case fileNotFound(String)
+    case jsonParseFailed(String)
+    case validationFailed([ValidationError])
+    
+    public var errorDescription: String? {
+        switch self {
+        case .fileNotFound(let path):
+            return "文件未找到: \(path)"
+        case .jsonParseFailed(let reason):
+            return "JSON 解析失败: \(reason)"
+        case .validationFailed(let errors):
+            return "数据验证失败: \(errors.count) 个错误"
+        }
+    }
+}
+```
+
+### Result 类型
+使用 `Result` 类型处理可能失败的操作：
+
+```swift
+func importJSON(from url: URL) -> Result<[Word], ImportError> {
+    // 实现导入逻辑
+    // 成功返回 .success([Word])
+    // 失败返回 .failure(ImportError)
+}
+```
+
+### 异步错误处理
+使用 `async throws` 处理异步操作：
+
+```swift
+func fetchWords() async throws -> [Word] {
+    // 实现获取逻辑
+    // 抛出错误使用 throw ImportError.xxx
+}
+```
+
+## SwiftUI 视图
+
+### 视图结构
+```swift
+struct WordCardView: View {
+    // 1. 属性声明
+    @StateObject private var viewModel: WordCardViewModel
+    @EnvironmentObject var repository: WordRepository
+    
+    // 2. body 计算属性
+    var body: some View {
+        // 视图内容
+    }
+    
+    // 3. 私有辅助视图
+    private var cardContent: some View {
+        // ...
+    }
+    
+    // 4. 私有方法
+    private func handleAction() {
+        // ...
+    }
+}
+```
+
+### 状态管理
+- 使用 `@State` 管理本地状态
+- 使用 `@StateObject` 管理视图模型
+- 使用 `@EnvironmentObject` 共享数据
+- 使用 `@Binding` 双向绑定
+
+### macOS 14.0+ 要求
+✅ **重要**: 所有代码必须兼容 macOS 14.0+！
+
+可以使用 macOS 14.0+ 的原生 API：
+
+```swift
+// ✅ 正确：macOS 14.0+ 语法（推荐）
+.onChange(of: value) { oldValue, newValue in
+    // 可以直接使用旧值和新值
+}
+
+// ✅ 正确：macOS 14.0+ 键盘事件处理
+.onKeyPress(.space) {
+    // 处理空格键
+    return .handled
+}
+```
+
+**注意**：项目最低支持版本为 macOS 14.0，无需维护 macOS 13.0 的兼容性代码。
+
+## 数据库操作
+
+### SQLite.swift 使用
+```swift
+import SQLite
+
+// 定义表结构
+let words = Table("words")
+let id = Expression<Int64>("id")
+let word = Expression<String>("word")
+let frequency = Expression<Int>("frequency")
+
+// 查询
+func fetchWords() throws -> [Word] {
+    return try db.prepare(words)
+        .map { row in
+            Word(
+                id: Int(row[id]),
+                word: row[word],
+                frequency: row[frequency]
+            )
+        }
+}
+
+// 插入
+func insertWord(_ word: Word) throws {
+    try db.run(words.insert(
+        self.word <- word.word,
+        self.frequency <- word.frequency
+    ))
+}
+```
+
+## 代码组织
+
+### 扩展分离
+将协议实现放在单独的 extension 中：
+
+```swift
+public struct Word: Codable {
+    // 主要实现
+}
+
+extension Word: Equatable {
+    public static func == (lhs: Word, rhs: Word) -> Bool {
+        // 实现
+    }
+}
+```
+
+### 私有辅助方法
+将复杂的逻辑拆分为私有方法：
+
+```swift
+public func processData() {
+    validateInput()
+    let processed = transformData()
+    saveResult(processed)
+}
+
+private func validateInput() {
+    // 验证逻辑
+}
+
+private func transformData() -> ProcessedData {
+    // 转换逻辑
+}
+```
+
+## 测试
+
+### 单元测试
+```swift
+import XCTest
+@testable import WordApp
+
+final class WordRepositoryTests: XCTestCase {
+    func testFetchWords() throws {
+        // 测试实现
+    }
+}
+```
+
+### 测试数据
+使用测试专用的 JSON 文件（放在 `WordApp/Tests/TestData/` 目录）
+
+## 性能优化
+
+1. **批量操作**: 数据库操作使用批量插入/更新
+2. **异步处理**: 耗时操作使用异步方法
+3. **缓存策略**: 对频繁访问的数据使用缓存
+4. **懒加载**: 使用 `lazy` 关键字延迟初始化
+
+## 代码示例模板
+
+### Service 类模板
+```swift
+/// 服务类描述
+public class SomeService {
+    /// 单例实例
+    public static let shared = SomeService()
+    
+    private init() {}
+    
+    /// 执行操作
+    /// - Parameter input: 输入参数
+    /// - Returns: 操作结果
+    /// - Throws: 可能的错误
+    public func performOperation(input: String) throws -> Result {
+        // 实现
+    }
+}
+```
+
+### ViewModel 模板
+```swift
+/// 视图模型
+@MainActor
+class SomeViewModel: ObservableObject {
+    @Published var items: [Item] = []
+    @Published var isLoading = false
+    @Published var error: Error?
+    
+    private let repository: SomeRepository
+    
+    init(repository: SomeRepository) {
+        self.repository = repository
+    }
+    
+    func loadData() async {
+        isLoading = true
+        defer { isLoading = false }
+        
+        do {
+            items = try await repository.fetchItems()
+        } catch {
+            self.error = error
+        }
+    }
+}
+```
+

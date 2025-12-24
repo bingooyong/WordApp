@@ -1,0 +1,230 @@
+---
+description: 单词翻译和缓存管理规范
+applyTo:
+  - "**/generate_word_stats.py"
+  - "**/*translation*.py"
+  - "**/*translate*.py"
+---
+
+# 单词翻译和缓存管理
+
+## 翻译策略
+
+### 优先使用 NLTK WordNet
+
+1. **获取词性和中文释义**:
+   ```python
+   import nltk
+   from nltk.corpus import wordnet as wn
+   
+   def get_word_info(word: str) -> Tuple[str, str]:
+       """
+       获取单词的词性和中文释义
+       
+       Args:
+           word: 要查询的单词
+           
+       Returns:
+           (词性字符串, 中文释义字符串)
+       """
+       synsets = wn.synsets(word)
+       pos_set = set()
+       meanings = set()
+       pos_map = {'n': 'n.', 'v': 'v.', 'a': 'adj.', 's': 'adj.', 'r': 'adv.'}
+       
+       for syn in synsets:
+           # 获取词性
+           p = syn.pos()
+           if p in pos_map:
+               pos_set.add(pos_map[p])
+           
+           # 获取中文释义
+           lemmas = syn.lemmas(lang='cmn')
+           for l in lemmas:
+               name = l.name().replace('_', ' ')
+               meanings.add(name)
+       
+       pos_str = ", ".join(sorted(pos_set))
+       meaning_str = "; ".join(list(meanings)[:5])
+       
+       return pos_str, meaning_str
+   ```
+
+2. **词形还原（lemmatization）**:
+   ```python
+   from nltk.stem import WordNetLemmatizer
+   
+   lemmatizer = WordNetLemmatizer()
+   # 尝试不同词性
+   lemma_v = lemmatizer.lemmatize(word, 'v')
+   lemma_a = lemmatizer.lemmatize(word, 'a')
+   ```
+
+3. **词性标注（POS tagging）**:
+   ```python
+   import nltk
+   
+   tags = nltk.pos_tag([word])
+   tag = tags[0][1]  # 获取词性标签
+   ```
+
+### 在线翻译作为备选
+
+使用 `deep_translator` 的 GoogleTranslator：
+
+```python
+from deep_translator import GoogleTranslator
+
+def fetch_online_translation(word: str) -> str:
+    """
+    从在线翻译服务获取翻译
+    
+    Args:
+        word: 要翻译的单词
+        
+    Returns:
+        中文翻译
+    """
+    try:
+        translator = GoogleTranslator(source='auto', target='zh-CN')
+        result = translator.translate(word)
+        return result if result else ""
+    except Exception as e:
+        print(f"翻译失败: {e}")
+        return ""
+```
+
+## 翻译缓存管理
+
+### 缓存文件结构
+
+使用 JSON 文件存储翻译缓存，文件路径：`docs/translation_cache.json`
+
+```json
+{
+  "word1": "翻译1",
+  "word2": "翻译2"
+}
+```
+
+### 缓存操作
+
+```python
+import json
+import os
+from typing import Dict
+
+CACHE_FILE = "docs/translation_cache.json"
+TRANS_CACHE: Dict[str, str] = {}
+
+def load_cache() -> None:
+    """加载翻译缓存"""
+    global TRANS_CACHE
+    if os.path.exists(CACHE_FILE):
+        try:
+            with open(CACHE_FILE, 'r', encoding='utf-8') as f:
+                TRANS_CACHE = json.load(f)
+        except Exception as e:
+            print(f"加载缓存失败: {e}")
+            TRANS_CACHE = {}
+
+def save_cache() -> None:
+    """保存翻译缓存"""
+    with open(CACHE_FILE, 'w', encoding='utf-8') as f:
+        json.dump(TRANS_CACHE, f, ensure_ascii=False, indent=2)
+
+def translate_word(word: str, use_cache: bool = True) -> str:
+    """
+    翻译单词（带缓存）
+    
+    Args:
+        word: 要翻译的单词
+        use_cache: 是否使用缓存
+        
+    Returns:
+        中文翻译
+    """
+    # 检查缓存
+    if use_cache and word in TRANS_CACHE:
+        return TRANS_CACHE[word]
+    
+    # 先尝试 WordNet
+    pos, meaning = get_word_info(word)
+    if meaning:
+        result = meaning.split(';')[0]  # 取第一个释义
+    else:
+        # 备选：在线翻译
+        result = fetch_online_translation(word)
+    
+    # 保存到缓存
+    if result and use_cache:
+        TRANS_CACHE[word] = result
+    
+    return result
+```
+
+### 缓存使用流程
+
+```python
+# 程序启动时
+load_cache()
+
+# 翻译单词
+translation = translate_word("example", use_cache=True)
+
+# 程序结束时
+save_cache()
+```
+
+## NLTK 数据初始化
+
+确保 NLTK 数据已下载：
+
+```python
+import nltk
+
+def ensure_nltk_data():
+    """确保 NLTK 数据已下载"""
+    try:
+        nltk.data.find('corpora/wordnet.zip')
+        nltk.data.find('corpora/omw-1.4.zip')
+        nltk.data.find('taggers/averaged_perceptron_tagger.zip')
+    except LookupError:
+        print("正在下载 NLTK 数据（这可能需要一些时间）...")
+        nltk.download('wordnet', quiet=True)
+        nltk.download('omw-1.4', quiet=True)
+        nltk.download('averaged_perceptron_tagger', quiet=True)
+```
+
+## 完整翻译函数示例
+
+```python
+def get_word_info_with_fallback(word: str) -> Tuple[str, str]:
+    """
+    获取单词信息（WordNet + 在线翻译备选）
+    
+    Args:
+        word: 要查询的单词
+        
+    Returns:
+        (词性字符串, 中文释义字符串)
+    """
+    # 1. 尝试 WordNet
+    pos, meaning = get_word_info(word)
+    
+    # 2. 如果没有找到，使用在线翻译
+    if not meaning:
+        online_trans = fetch_online_translation(word)
+        if online_trans:
+            meaning = online_trans
+    
+    return pos, meaning
+```
+
+## 注意事项
+
+1. **网络依赖**: 在线翻译功能需要网络连接
+2. **API 限制**: 注意在线翻译服务的请求频率限制，使用缓存减少请求
+3. **缓存更新**: 定期清理或更新缓存文件
+4. **错误处理**: 翻译失败时返回空字符串，不中断程序执行
+

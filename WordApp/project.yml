@@ -1,0 +1,32 @@
+name: WordApp
+options:
+  bundleIdPrefix: com.mba
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  xcodeVersion: "15.0"
+targets:
+  WordApp:
+    type: application
+    platform: macOS
+    sources:
+      - path: .
+        excludes:
+          - "**/*.md"
+          - "**/PROJECT_SETUP.md"
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.mba.wordapp
+      MARKETING_VERSION: "1.0.0"
+      CURRENT_PROJECT_VERSION: "1"
+      SWIFT_VERSION: "5.9"
+      MACOSX_DEPLOYMENT_TARGET: "14.0"
+      INFOPLIST_FILE: Info.plist
+    dependencies:
+      - package: SQLite.swift
+        product: SQLite
+packages:
+  SQLite.swift:
+    url: https://github.com/stephencelis/SQLite.swift
+    from: "0.15.0"
+    # 注意：URL 不应该包含 .git 后缀
+
